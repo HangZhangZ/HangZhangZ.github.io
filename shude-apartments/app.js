@@ -102,7 +102,7 @@
   }
   function renderList() {
     $('result-count').textContent = currentVisible.length;
-    $('catalog-summary').textContent = `共收录${D.apartments.length}家 · 照片对应具体房型`;
+    $('catalog-summary').textContent = `${D.apartments.length}家已核实 · 另有${D.research?.leads?.length || 0}条补充线索`;
     $('property-list').innerHTML = currentVisible.length ? currentVisible.map(card).join('') : `<div class="empty-state">${state.catalog==='new' ? '暂未核实到符合范围、2025年起开业且不属于已知保租房项目的商业公寓。开业年份未知的项目仍保留在全部选择中。' : '当前条件下暂无已核实公寓。'}<br><button class="button" id="reset-budget">恢复全部公寓</button></div>`;
     $('property-list').querySelectorAll('[data-property]').forEach(el => el.addEventListener('click', () => selectProperty(el.dataset.property, true)));
     const reset = $('reset-budget');
@@ -286,6 +286,7 @@
   function renderMethod() {
     $('method-content').innerHTML = `
       <h3>筛选范围</h3><p>展示本轮核实的${D.apartments.length}家品牌商业长租公寓，已排除有明确保租房资料的建融家园、光华云境自如寓及有巢等项目。普通住宅散租、合租卧室和酒店住宿产品不纳入。公开商业招租不等于每个房号均取得未纳保的行政证明，签约前可向门店确认具体房号是否需住房资格审核。部分品牌门店兼营日租，整栋住客结构尚未核实。</p>
+      <h3>本轮扩大搜索</h3><p>补查中坝、万家湾、培风、蔡桥、成都西站／青羊万达及机投桥、武青南路周边。新增豆宝·容居公寓、芙深公寓两条本地运营线索，可从“补充公寓”查看逐项证据。补充线索不计入已核实数量、价格筛选或通勤排序；尚未确认实际入口的项目暂不在地图上标点。没有检索到保租房资料不能作为“非保租房”的证明。检索存在公开资料覆盖限制，清单不代表周边全部公寓。</p>
       <h3>学校与位置</h3><p>统一到校终点为<strong>树德中学光华校区东门（光华南二路255号）</strong>。来源地图采用GCJ-02或BD-09坐标，页面统一转换至WGS84以匹配OpenStreetMap底图。品牌地图标注点不等于实测楼门。学校实际开放校门仍需确认。</p>
       <p><a href="${esc(D.school.source)}">学校东门地图</a> · <a href="https://noi.cn/gs/xw/sc/2026-10-26/943149.shtml">东门地址依据</a></p>
       <h3>房型照片、开业信息与租赁入口</h3><p>每张照片与相应房型、面积、价格来自同一来源，点击房型会一起切换。官方房型图不代表指定空置房号的现场情况。开业、上市、商业街区焕新和翻新日期分别表述；未核实年份不按照片新旧推断。按钮使用普通网页链接在当前页直接跳转，并提供复制地址。冠寓官方入口为门店页选房型预约；部分合作平台直达房型。在线咨询、预约和最终签约可能要求运营方手机号或账号。</p><h3>价格怎么读</h3><p>价格为2026年12月27日检索到的官网或合作租赁平台展示月租。每个房型的面积和价格来自同一页面；“起”表示最低展示价，不保证该价格的房间仍空置。预算筛选只比较起租价。服务费、水电、押金、租期和付款方式未计入总月费用。</p>
@@ -307,6 +308,25 @@
     const a = document.createElement('a'); a.href = url; a.download = 'Shude_Guanghua_Apartments_2026-12-27.csv'; a.click();
     setTimeout(() => URL.revokeObjectURL(url), 5000);
   }
+  function openResearch(id) {
+    if (!$('research-dialog').open) $('research-dialog').showModal();
+    $('research-content').querySelectorAll('[data-lead-card]').forEach(card => card.classList.toggle('lead-selected', card.dataset.leadCard === id));
+    if (id) {
+      const url = new URL(location.href); url.searchParams.set('lead', id); history.replaceState(null, '', url);
+      Array.from($('research-content').querySelectorAll('[data-lead-card]')).find(card => card.dataset.leadCard === id)?.scrollIntoView({ block: 'nearest' });
+    } else { $('research-dialog').scrollTop = 0; }
+  }
+  function renderResearch() {
+    const research = D.research, leads = research?.leads || [];
+    $('research-count').textContent = leads.length;
+    $('research-summary').innerHTML = `<strong>本轮补充 ${leads.length} 条本地公寓线索</strong><p>已有资料与待确认项均可查看。</p><div class="lead-shortcuts">${leads.map(p => `<button class="button" data-open-lead="${esc(p.id)}">${esc(p.shortName)}</button>`).join('')}</div><small>补充线索独立展示，不参与上方预算筛选。</small>`;
+    $('research-content').innerHTML = `<p class="research-intro">${esc(research.summary)}</p><p class="research-areas"><strong>本轮补查片区：</strong>${esc(research.areas.join('、'))}。仍优先近校及地铁两站内的选择，延伸片区单独注明。</p>${leads.map(p => `<article class="lead-card" data-lead-card="${esc(p.id)}" id="lead-${esc(p.id)}"><div class="lead-heading"><div><p class="detail-kicker">${esc(p.areaName)}</p><h3>${esc(p.name)}</h3></div><span class="badge lead-status">${esc(p.statusLabel)}</span></div><p>${esc(p.summary)}</p><dl class="lead-facts"><dt>${esc(p.addressLabel)}</dt><dd>${esc(p.address)}</dd><dt>月租／房型</dt><dd>${esc(p.quoteNote)}</dd><dt>附加费用</dt><dd>${esc(p.feesNote)}</dd><dt>新旧信息</dt><dd>${esc(p.openedNote)}</dd><dt>通勤</dt><dd>${esc(p.commuteNote)}</dd><dt>保租房属性</dt><dd>${esc(p.eligibilityNote)}</dd></dl><div class="lead-evidence"><h4>已找到的证据</h4><ul>${p.evidence.map(s => `<li>${esc(s)}</li>`).join('')}</ul></div><div class="lead-missing"><h4>仍需向门店确认</h4><ul>${p.missing.map(s => `<li>${esc(s)}</li>`).join('')}</ul></div><p class="accuracy-note">${esc(p.photoNote)}</p><div class="source-links">${p.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)} ↗</a>`).join('')}</div><button class="button share-lead" data-share-lead="${esc(p.id)}">复制这家公寓的补查链接</button></article>`).join('')}<details class="research-exclusions"><summary>本轮未加入推荐的其他项目（${research.notAdded.length}项）</summary><ul>${research.notAdded.map(p => `<li><strong>${esc(p.name)}</strong>：${esc(p.reason)} <a href="${esc(p.sourceUrl)}" target="_blank" rel="noopener noreferrer">查看依据 ↗</a></li>`).join('')}</ul></details><p class="accuracy-note">${esc(research.limitations)} · 更新于 ${esc(research.updated)}</p><a href="research-notes.md">查看完整搜索记录</a>`;
+    document.querySelectorAll('[data-open-lead]').forEach(button => button.addEventListener('click', () => openResearch(button.dataset.openLead)));
+    document.querySelectorAll('[data-share-lead]').forEach(button => button.addEventListener('click', () => {
+      const url = new URL(D.publicUrl || location.href); url.searchParams.set('lead', button.dataset.shareLead); copyText(url.href);
+    }));
+    $('research-dialog').addEventListener('close', () => { const url = new URL(location.href); url.searchParams.delete('lead'); history.replaceState(null, '', url); });
+  }
   document.querySelectorAll('[data-mode]').forEach(el => el.addEventListener('click', () => setMode(el.dataset.mode)));
   $('budget').addEventListener('input', event => { state.budget = Number(event.target.value); update(); });
   $('sort').addEventListener('change', event => { state.sort = event.target.value; update(); });
@@ -319,10 +339,12 @@
   $('basemap-layer').addEventListener('change', e => { if (e.target.checked) tiles.addTo(map); else { map.removeLayer(tiles); $('tile-status').hidden = true; } });
   $('compare-open').addEventListener('click', () => { renderCompare(); $('compare-dialog').showModal(); });
   $('method-open').addEventListener('click', () => $('method-dialog').showModal());
+  $('research-open').addEventListener('click', () => openResearch());
   document.querySelectorAll('.dialog-close').forEach(btn => btn.addEventListener('click', () => btn.closest('dialog').close()));
   document.querySelectorAll('dialog').forEach(dialog => dialog.addEventListener('click', e => { if (e.target === dialog) { const r=dialog.getBoundingClientRect(); if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom) dialog.close(); } }));
   $('export-csv').addEventListener('click', exportCsv);
-  renderMethod(); setMode(state.mode); fitAll();
+  renderMethod(); renderResearch(); setMode(state.mode); fitAll();
+  if (D.research.leads.some(p => p.id === urlState.get('lead'))) openResearch(urlState.get('lead'));
   const observer = new ResizeObserver(() => map.invalidateSize({ animate: false }));
   observer.observe($('map'));
   window.addEventListener('orientationchange', () => setTimeout(() => { map.invalidateSize(); fitAll(); }, 200));

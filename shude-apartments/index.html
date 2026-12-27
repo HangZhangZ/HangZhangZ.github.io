@@ -8,12 +8,12 @@
   <meta name="description" content="成都树德中学光华校区商业长租公寓地图：排除保租房，比较房型图片、月租、开业信息及到校通勤，直达租赁预约页面。">
   <title>树德光华 · 公寓通勤地图</title>
   <link rel="stylesheet" href="vendor/leaflet.css">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=20261227-research2">
 </head>
 <body>
   <header class="header">
     <div class="brand"><span class="brand-icon" aria-hidden="true">⌂</span><div><h1>树德光华 <span>公寓通勤地图</span></h1><p>房型图片 · 月租与通勤 · 更新于 2026.12.27</p></div></div>
-    <div class="header-actions"><button id="share-map" class="button">分享地图</button><button id="compare-open" class="button">全量对比</button><button id="method-open" class="button subtle">数据与说明</button></div>
+    <div class="header-actions"><button id="research-open" class="button">补充公寓 <span id="research-count"></span></button><button id="share-map" class="button">分享地图</button><button id="compare-open" class="button">全量对比</button><button id="method-open" class="button subtle">数据与说明</button></div>
   </header>
   <section class="toolbar" aria-label="筛选公寓">
     <div class="mode-group" aria-label="通勤方式">
@@ -27,7 +27,8 @@
   </section>
   <main class="workspace">
     <aside class="sidebar" aria-label="公寓选择">
-      <div class="list-heading"><div><h2>可选公寓 <span id="result-count"></span></h2><p id="catalog-summary">点击查看实拍房型与预约入口</p></div><label class="sr-only" for="sort">排序方式</label><select id="sort"><option value="time">按通勤</option><option value="price">按起租价</option><option value="new">较新优先</option><option value="distance">按直线距离</option></select></div>
+      <div class="list-heading"><div><h2>已核实公寓 <span id="result-count"></span></h2><p id="catalog-summary">点击查看实拍房型与预约入口</p></div><label class="sr-only" for="sort">排序方式</label><select id="sort"><option value="time">按通勤</option><option value="price">按起租价</option><option value="new">较新优先</option><option value="distance">按直线距离</option></select></div>
+      <section id="research-summary" class="research-summary" aria-label="本轮补充公寓"></section>
       <div id="property-list" class="property-list"></div>
       <p class="list-footnote">排除已确认的保租房、酒店与住宅散租。房型图片、租金与入口逐一对应；展示价不代表当前空房。通勤为到校东门的估算。</p>
     </aside>
@@ -41,11 +42,12 @@
   </main>
   <dialog id="compare-dialog" class="compare-dialog"><div class="dialog-head"><div><h2 id="compare-title">公寓一起比较</h2><p>通勤终点统一为光华校区东门；时间均为规划估算。</p></div><button class="button dialog-close" aria-label="关闭对比">关闭</button></div><div id="compare-table" class="table-wrap"></div><div class="dialog-foot"><span>月租为展示价，房源与费用以门店确认为准。</span><button id="export-csv" class="button">导出对比表</button></div></dialog>
   <dialog id="method-dialog" class="method-dialog"><div class="dialog-head"><div><h2>数据与说明</h2><p>位置、价格与通勤，使用不同的证据口径。</p></div><button class="button dialog-close" aria-label="关闭说明">关闭</button></div><div id="method-content" class="method-content"></div></dialog>
+  <dialog id="research-dialog" class="research-dialog" aria-labelledby="research-title"><div class="dialog-head"><div><h2 id="research-title">补充公寓与核实进度</h2><p>本地公寓也纳入搜索；已知资料和待确认项分别列出。</p></div><button class="button dialog-close" aria-label="关闭补充公寓">关闭</button></div><div id="research-content" class="research-content"></div></dialog>
   <dialog id="photo-dialog" class="photo-dialog"><div class="dialog-head"><h2 id="photo-title">房型照片</h2><button class="button dialog-close" aria-label="关闭照片">关闭</button></div><img id="photo-full" alt=""><p id="photo-caption"></p></dialog>
   <div id="toast" class="toast" role="status" hidden></div>
-  <noscript><p class="noscript">请启用JavaScript查看交互式地图。收录9家公寓：冠寓光华大道、冠寓成都西站、冠寓青羊新城、冠寓武侯欢肆、武青南路柚米寓、成都西站自如寓Lite、草莓社区青羊、冠寓武侯新城和冠寓金楠天街。所有通勤时间包含到学校东门的接驳。</p></noscript>
+  <noscript><p class="noscript">请启用JavaScript查看交互式地图。收录9家已核实公寓，并补查豆宝·容居公寓、芙深公寓。补充项目的租金、运营及通勤仍有待核实项，详见<a href="research-notes.md">本轮搜索记录</a>。所有通勤时间包含到学校东门的接驳。</p></noscript>
   <script src="vendor/leaflet.js"></script>
-  <script src="data.js"></script>
-  <script src="app.js"></script>
+  <script src="data.js?v=20261227-research2"></script>
+  <script src="app.js?v=20261227-research2"></script>
 </body>
 </html>

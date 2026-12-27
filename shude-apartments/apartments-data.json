@@ -6238,5 +6238,143 @@
     ]
   },
   "publicUrl": "https://hangzhangz.github.io/shude-apartments/",
-  "excludedPolicy": "已排除检索中明确属于保障性租赁住房的项目；当前清单为普通商业招租产品，并不表示已取得每一房号未纳保的行政证明。"
+  "excludedPolicy": "已排除检索中明确属于保障性租赁住房的项目；当前清单为普通商业招租产品，并不表示已取得每一房号未纳保的行政证明。",
+  "research": {
+    "updated": "2026-12-27",
+    "summary": "本轮在原9家基础上补查本地运营公寓，新增豆宝·容居和芙深两条线索。以下项目尚有门址、保租属性或供应状态等缺口，独立保留，便于继续核对。",
+    "areas": [
+      "中坝",
+      "万家湾",
+      "培风",
+      "蔡桥",
+      "成都西站／青羊万达",
+      "机投桥",
+      "武青南路"
+    ],
+    "leads": [
+      {
+        "id": "doubao_rongju",
+        "name": "豆宝·容居公寓",
+        "shortName": "豆宝·容居",
+        "areaName": "青羊万达／西环里片区",
+        "status": "pending",
+        "statusLabel": "门址／租金待核实",
+        "summary": "本轮补充的本地公寓线索。招聘资料与同名住房租赁企业提供了存在及片区线索，尚缺可核实的正式招租房型页。",
+        "addressLabel": "企业登记地址",
+        "address": "成都市青羊区日月大道一段889号7栋4层401号；仅为企业登记线索，实际公寓入口及运营楼层待确认。",
+        "quoteNote": "月租、面积和房型均待门店提供；未填入估计价格。",
+        "feesNote": "物业／服务费、水电单价、押付方式及最短租期均待核实。",
+        "openedNote": "企业登记资料载有2026年成立信息；企业成立时间不能当作公寓开业或装修年份。",
+        "commuteNote": "实际可通行入口未核实，暂不标精确地图点，也不计算到学校东门的分钟数。",
+        "eligibilityNote": "尚未确认；不能因公开搜索未见纳保记录就认定为非保租房。",
+        "evidence": [
+          "招聘检索记录列出豆宝·容居公寓，另有豆宝公寓在青羊万达片区招聘的记录；仅佐证项目线索。",
+          "同名住房租赁企业的登记地址指向日月大道一段889号。"
+        ],
+        "missing": [
+          "公寓实际楼栋、入口、运营主体和可签约房号。",
+          "同一具体房型的面积、实拍、基础租金及完整费用。",
+          "具体房号是否纳保、是否需要资格审核，以及有无酒店日租混住。",
+          "开业／翻新日期，目标入住日的空房与租期。"
+        ],
+        "photoNote": "尚无可与具体房型和月租对应的公开图片，暂不展示其他项目或通用装修图。下方为线索来源，并非订房入口。",
+        "sources": [
+          {
+            "label": "企业登记地址线索",
+            "url": "https://gongshang.mingluji.com/sichuan/name/四川豆宝容居住房租赁有限公司",
+            "kind": "third_party_company_directory"
+          },
+          {
+            "label": "豆宝·容居招聘线索（非招租页）",
+            "url": "https://www.yupao.com/zhaogong/358691609.html",
+            "kind": "recruitment_search_record"
+          },
+          {
+            "label": "青羊万达片区招聘记录",
+            "url": "https://www.zhipin.com/zhaopin/b329b8f831f9f90f0nx63921Ew~~/",
+            "kind": "recruitment_search_record"
+          }
+        ],
+        "quote": null,
+        "coordinates": null,
+        "metrics": null
+      },
+      {
+        "id": "fushen_wuhou",
+        "name": "芙深公寓·武侯店",
+        "shortName": "芙深公寓",
+        "areaName": "武科东三路／武青南路延伸片区",
+        "status": "pending",
+        "statusLabel": "有招租记录／条件待核实",
+        "summary": "平台有同一门店多个独立卫浴开间的月租记录，属于值得补查的本地运营线索。需继续核对当前供应、项目属性和到站接驳。",
+        "addressLabel": "招租页地址",
+        "address": "成都市武侯区武科东三路3号（武侯新城科创园）；具体楼栋及入口待确认。",
+        "quoteNote": "2026-12-08更新的房源记录：26㎡开间、1室0厅1卫，展示基础月租¥1,242。仅为该房型的挂牌参考，当前空房与成交价待确认。",
+        "feesNote": "同页另列物业费¥165/月，按挂牌项合计¥1,407/月起（水电等另计）；页面费用字段存在不同口径，须索取完整账单确认。",
+        "openedNote": "尚未核实开业或翻新年份；平台最近更新不等于新开业。",
+        "commuteNote": "属于武青南路延伸片区。原房源主要介绍武侯立交站，不能据此认定9号线到站步行短；实际入口、合适地铁站口与门到门时间待核实。",
+        "eligibilityNote": "平台有市场化月租记录，仍需核实该房号是否纳保及有无申请资格；暂不列入已核实非保租房选择。",
+        "evidence": [
+          "安居客房源记录给出26㎡、¥1,242/月与独立卫生间，发布人门店栏为芙深武侯店。",
+          "同一房源描述提供门址、物业费及安保维修服务。",
+          "另一个11㎡、¥798/月的页面已显示过期，未用作当前起租价。"
+        ],
+        "missing": [
+          "对应具体房号的当前空置状态、图片、楼层与采光。",
+          "完整费用清单及月付、短租条件；核对平台字段与正文费用口径。",
+          "纳保／资格要求，是否整栋统一运营、是否存在日租混住。",
+          "核实公寓入口和9号线接驳路线，再计算到校通勤。"
+        ],
+        "photoNote": "原招租页附有房间图片，可从来源页查看；尚未逐张核实与当前房号的对应关系，未搬入地图房型图库。",
+        "sources": [
+          {
+            "label": "26㎡月租及房型原始记录",
+            "url": "https://cd.zu.anjuke.com/fangyuan/4826155648934924",
+            "kind": "rental_listing",
+            "listingUpdated": "2026-12-08"
+          },
+          {
+            "label": "11㎡旧房源（已过期，仅核对历史）",
+            "url": "https://cd.zu.anjuke.com/fangyuan/4869859898172425",
+            "kind": "expired_rental_listing"
+          }
+        ],
+        "quote": {
+          "rent": 1242,
+          "areaSqm": 26,
+          "managementFee": 165,
+          "knownMonthlySubtotal": 1407,
+          "currency": "CNY",
+          "availability": "unconfirmed",
+          "listingUpdated": "2026-12-08",
+          "sourceUrl": "https://cd.zu.anjuke.com/fangyuan/4826155648934924"
+        },
+        "coordinates": null,
+        "metrics": null
+      }
+    ],
+    "notAdded": [
+      {
+        "name": "蜀府有巢国际公寓社区·机投桥店",
+        "reason": "公开报道明确为保租房项目，按用户要求排除。",
+        "sourceUrl": "https://www.haofangdp.com/fjdpbj/newslist/reviewconsultation?itemId=7459069575603877265"
+      },
+      {
+        "name": "光华尚居（光华北六路333号）",
+        "reason": "公开报道明确为保租房项目，按用户要求排除。",
+        "sourceUrl": "https://news.chengdu.cn/2025/0911/68c27d4f85a81b09055e1314.shtml?phone=yes"
+      },
+      {
+        "name": "武侯悦湖·创客公寓",
+        "reason": "检索到个人转租及同楼酒店产品，尚无足以确认本次要求的统一运营长租门店资料，暂不作为推荐。",
+        "sourceUrl": "https://www.wellcee.com/cn/rent-apartment/1794149095251920"
+      },
+      {
+        "name": "冠寓·双凤桥",
+        "reason": "有2023年开业报道，但本轮访问原门店入口跳转到城市目录，未确认当前可订房型；仅保留历史记录。",
+        "sourceUrl": "https://sichuan.scol.com.cn/amsc/202308/58951613.html"
+      }
+    ],
+    "limitations": "本轮为公开网络补查，不是完整POI普查或现场核验。招聘／工商信息只用于发现线索，不能证明当前空房、实际入口、开业年份或非保租属性。原9家未在本轮重新查价。"
+  }
 }
