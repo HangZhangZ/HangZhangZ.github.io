@@ -1,0 +1,6242 @@
+{
+  "updated": "2026-12-27",
+  "school": {
+    "name": "树德中学光华校区东门",
+    "address": "成都市青羊区光华南二路255号",
+    "gcj": {
+      "lng": 103.969489,
+      "lat": 30.667584
+    },
+    "wgs": {
+      "lng": 103.96729,
+      "lat": 30.6702528
+    },
+    "source": "https://www.amap.com/place/B001C8N4V7"
+  },
+  "campusBoundary": {
+    "type": "Feature",
+    "properties": {
+      "name": "树德中学（光华校区）",
+      "source": "https://www.openstreetmap.org/way/443396509",
+      "source_api": "https://api.openstreetmap.org/api/0.6/way/443396509/full.json",
+      "osm_way_version": 4,
+      "osm_timestamp": "2026-01-11T11:07:17Z",
+      "attribution": "© OpenStreetMap contributors, ODbL"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            103.9629468,
+            30.671125
+          ],
+          [
+            103.9629633,
+            30.6685054
+          ],
+          [
+            103.9672778,
+            30.6685442
+          ],
+          [
+            103.9674416,
+            30.6686573
+          ],
+          [
+            103.9672653,
+            30.6710368
+          ],
+          [
+            103.9670328,
+            30.6711653
+          ],
+          [
+            103.9629468,
+            30.671125
+          ]
+        ]
+      ]
+    }
+  },
+  "apartments": [
+    {
+      "id": "guanghua_avenue",
+      "name": "龙湖冠寓成都光华大道店",
+      "shortName": "冠寓·光华大道",
+      "mapName": "光华大道店",
+      "brand": "龙湖冠寓",
+      "areaName": "万家湾 / 中坝",
+      "address": "青羊区光华西五路55号天府匠芯B1栋2单元",
+      "summary": "近校片区，优先比较直接步行或骑行到校。",
+      "gcj": {
+        "lng": 103.957058,
+        "lat": 30.666474
+      },
+      "wgs": {
+        "lng": 103.954897,
+        "lat": 30.6691743
+      },
+      "priceFrom": 1485,
+      "priceLabel": "品牌官网展示价",
+      "areaLabel": "27–35㎡",
+      "rooms": [
+        {
+          "roomId": "5397",
+          "area": "34㎡",
+          "rentMin": 1553,
+          "rentMax": 2191,
+          "status": "官方展示可租，指定入住日待确认",
+          "priceSourceUrl": "https://iguanyu.com/cd/guanyudetail/235/582",
+          "bookingUrl": "https://iguanyu.com/cd/guanyudetail/235/582",
+          "bookingType": "appointment",
+          "bookingLabel": "品牌官网 · 选房型预约",
+          "bookingNote": "进入官方门店页选择此房型，预约看房或咨询；提交预约可能需要手机号登录。",
+          "photos": [
+            {
+              "url": "https://goyoo-assets.longfor.com/prod/common/CDOPWPn_97hTOWS-J5TH1w.jpg",
+              "caption": "精选温馨单间D · 官网房型参考图",
+              "sourceUrl": "https://iguanyu.com/cd/guanyudetail/235/582",
+              "visuallyChecked": false,
+              "httpStatus": 200,
+              "imageBytes": 384332,
+              "attribution": "图片来自对应品牌/租赁平台房型页面，版权归原权利人",
+              "fit": "contain",
+              "previewUrl": "https://goyoo-assets.longfor.com/prod/common/CDOPWPn_97hTOWS-J5TH1w.jpg?x-oss-process=image/resize,s_570/interlace,1/format,jpg",
+              "previewBytes": 105261,
+              "previewHttpStatus": 200,
+              "localUrl": "images/guanghua_avenue_5397_0.jpg"
+            }
+          ],
+          "photoMatch": "same_source_same_room_type",
+          "photoNote": "图片与房型、面积、租金在同一官方公开数据记录中；软装、楼层、朝向和实际空房可能不同。",
+          "bookingHttpStatus": 200,
+          "bookingCheckedDate": "2026-12-27",
+          "title": "精选温馨单间D",
+          "source": "https://iguanyu.com/cd/guanyudetail/235/582"
+        },
+        {
+          "roomId": "5398",
+          "area": "33–34㎡",
+          "rentMin": 1680,
+          "rentMax": 2368,
+          "status": "官方展示可租，指定入住日待确认",
+          "priceSourceUrl": "https://iguanyu.com/cd/guanyudetail/235/582",
+          "bookingUrl": "https://iguanyu.com/cd/guanyudetail/235/582",
+          "bookingType": "appointment",
+          "bookingLabel": "品牌官网 · 选房型预约",
+          "bookingNote": "进入官方门店页选择此房型，预约看房或咨询；提交预约可能需要手机号登录。",
+          "photos": [
+            {
+              "url": "https://goyoo-assets.longfor.com/prod/common/geYGDSq8xbls3iU-zGNA2g.jpg",
+              "caption": "舒适温馨单间C · 官网房型参考图",
+              "sourceUrl": "https://iguanyu.com/cd/guanyudetail/235/582",
+              "visuallyChecked": false,
+              "httpStatus": 200,
+              "imageBytes": 452955,
+              "attribution": "图片来自对应品牌/租赁平台房型页面，版权归原权利人",
+              "fit": "contain",
+              "previewUrl": "https://goyoo-assets.longfor.com/prod/common/geYGDSq8xbls3iU-zGNA2g.jpg?x-oss-process=image/resize,s_570/interlace,1/format,jpg",
+              "previewBytes": 112513,
+              "previewHttpStatus": 200,
+              "localUrl": "images/guanghua_avenue_5398_0.jpg"
+            }
+          ],
+          "photoMatch": "same_source_same_room_type",
+          "photoNote": "图片与房型、面积、租金在同一官方公开数据记录中；软装、楼层、朝向和实际空房可能不同。",
+          "bookingHttpStatus": 200,
+          "bookingCheckedDate": "2026-12-27",
+          "title": "舒适温馨单间C",
+          "source": "https://iguanyu.com/cd/guanyudetail/235/582"
+        },
+        {
+          "roomId": "5399",
+          "area": "27–33㎡",
+          "rentMin": 1485,
+          "rentMax": 2063,
+          "status": "官方展示可租，指定入住日待确认",
+          "priceSourceUrl": "https://iguanyu.com/cd/guanyudetail/235/582",
+          "bookingUrl": "https://iguanyu.com/cd/guanyudetail/235/582",
+          "bookingType": "appointment",
+          "bookingLabel": "品牌官网 · 选房型预约",
+          "bookingNote": "进入官方门店页选择此房型，预约看房或咨询；提交预约可能需要手机号登录。",
+          "photos": [
+            {
+              "url": "https://goyoo-assets.longfor.com/prod/common/qwhVyoRgGX_4aDFq9s4Omw.jpg",
+              "caption": "精选阳光单间C · 官网房型参考图",
+              "sourceUrl": "https://iguanyu.com/cd/guanyudetail/235/582",
+              "visuallyChecked": true,
+              "httpStatus": 200,
+              "imageBytes": 322659,
+              "attribution": "图片来自对应品牌/租赁平台房型页面，版权归原权利人",
+              "fit": "contain",
+              "previewUrl": "https://goyoo-assets.longfor.com/prod/common/qwhVyoRgGX_4aDFq9s4Omw.jpg?x-oss-process=image/resize,s_570/interlace,1/format,jpg",
+              "previewBytes": 100291,
+              "previewHttpStatus": 200,
+              "localUrl": "images/guanghua_avenue_5399_0.jpg"
+            }
+          ],
+          "photoMatch": "same_source_same_room_type",
+          "photoNote": "图片与房型、面积、租金在同一官方公开数据记录中；软装、楼层、朝向和实际空房可能不同。",
+          "bookingHttpStatus": 200,
+          "bookingCheckedDate": "2026-12-27",
+          "title": "精选阳光单间C",
+          "source": "https://iguanyu.com/cd/guanyudetail/235/582"
+        }
+      ],
+      "amenities": [
+        {
+          "label": "公区",
+          "value": "健身房、书吧、台球、会客休息区（官网列示）"
+        },
+        {
+          "label": "厨卫",
+          "value": "具体房内厨房、卫浴配置请按租赁房号确认"
+        },
+        {
+          "label": "洗衣",
+          "value": "房内洗衣机配置待门店确认"
+        }
+      ],
+      "sources": [
+        {
+          "label": "冠寓官网 · 房型",
+          "url": "https://iguanyu.com/cd/guanyudetail/235/582"
+        },
+        {
+          "label": "地址交叉核实",
+          "url": "https://home.cdcyl.org.cn/web-sys-innDetail-2"
+        }
+      ],
+      "feesNote": "此处为基础月租，未确认服务费、水电和短租加价；指定日期空房需向门店确认。",
+      "priceSourceUrl": "https://iguanyu.com/cd/guanyudetail/235/582",
+      "straightKm": 1.1953382171560747,
+      "metrics": {
+        "walk": {
+          "min": 22,
+          "max": 28,
+          "km": 1.51,
+          "baseMinutes": 20.31,
+          "geometry": {
+            "coordinates": [
+              [
+                103.954894,
+                30.669734
+              ],
+              [
+                103.95609,
+                30.669738
+              ],
+              [
+                103.956071,
+                30.671377
+              ],
+              [
+                103.956209,
+                30.671378
+              ],
+              [
+                103.960788,
+                30.67142
+              ],
+              [
+                103.960935,
+                30.671417
+              ],
+              [
+                103.96734,
+                30.671464
+              ],
+              [
+                103.967399,
+                30.670964
+              ],
+              [
+                103.967416,
+                30.670681
+              ],
+              [
+                103.96744,
+                30.670259
+              ]
+            ],
+            "type": "LineString"
+          },
+          "geometryKind": "road_network",
+          "source": "Valhalla / FOSSGIS / OpenStreetMap",
+          "snapOffsetM": 76.60000000000001,
+          "evidence": "cached_road_network_estimate"
+        },
+        "bike": {
+          "min": 10,
+          "max": 14,
+          "km": 1.571,
+          "baseMinutes": 6.6,
+          "geometry": {
+            "coordinates": [
+              [
+                103.954894,
+                30.669734
+              ],
+              [
+                103.95609,
+                30.669738
+              ],
+              [
+                103.956218,
+                30.669739
+              ],
+              [
+                103.960804,
+                30.669771
+              ],
+              [
+                103.960817,
+                30.668376
+              ],
+              [
+                103.960954,
+                30.668377
+              ],
+              [
+                103.966231,
+                30.668414
+              ],
+              [
+                103.967571,
+                30.668424
+              ],
+              [
+                103.96747,
+                30.669718
+              ],
+              [
+                103.96744,
+                30.670259
+              ]
+            ],
+            "type": "LineString"
+          },
+          "geometryKind": "road_network",
+          "source": "Valhalla / FOSSGIS / OpenStreetMap",
+          "snapOffsetM": 76.60000000000001,
+          "evidence": "cached_road_network_estimate"
+        },
+        "metro": {
+          "min": 35,
+          "max": 55,
+          "lineLabel": "13号线1站（步行通常更快）",
+          "stops": 1,
+          "line": 13,
+          "steps": [
+            {
+              "type": "walk",
+              "label": "公寓步行至万家湾站",
+              "min": 13,
+              "max": 17,
+              "detail": "约0.91 km，路网参考；实际楼门与站口有差异",
+              "geometry": {
+                "coordinates": [
+                  [
+                    103.954894,
+                    30.669734
+                  ],
+                  [
+                    103.95609,
+                    30.669738
+                  ],
+                  [
+                    103.956086,
+                    30.668344
+                  ],
+                  [
+                    103.956094,
+                    30.666488
+                  ],
+                  [
+                    103.956096,
+                    30.666378
+                  ],
+                  [
+                    103.956208,
+                    30.666381
+                  ],
+                  [
+                    103.956286,
+                    30.666383
+                  ],
+                  [
+                    103.956724,
+                    30.666376
+                  ],
+                  [
+                    103.958454,
+                    30.666366
+                  ],
+                  [
+                    103.958484,
+                    30.666366
+                  ],
+                  [
+                    103.959266,
+                    30.666318
+                  ],
+                  [
+                    103.959908,
+                    30.66615
+                  ],
+                  [
+                    103.960432,
+                    30.66594
+                  ]
+                ],
+                "type": "LineString"
+              }
+            },
+            {
+              "type": "wait",
+              "label": "进出站与候车预留",
+              "min": 7,
+              "max": 12,
+              "detail": "规划预留，非实时等车时间"
+            },
+            {
+              "type": "train",
+              "label": "13号线 · 1站到培风",
+              "min": 2,
+              "max": 3,
+              "detail": "车内时间参考；地图为站间示意",
+              "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                  [
+                    103.960374,
+                    30.6658336
+                  ],
+                  [
+                    103.9749416,
+                    30.6639016
+                  ]
+                ]
+              }
+            },
+            {
+              "type": "walk",
+              "label": "培风站E口步行到东门",
+              "min": 17,
+              "max": 21,
+              "detail": "约1.18 km，仍需核对校门开放",
+              "geometry": {
+                "coordinates": [
+                  [
+                    103.973755,
+                    30.664655
+                  ],
+                  [
+                    103.971341,
+                    30.66463
+                  ],
+                  [
+                    103.971332,
+                    30.664734
+                  ],
+                  [
+                    103.971317,
+                    30.664997
+                  ],
+                  [
+                    103.971229,
+                    30.666546
+                  ],
+                  [
+                    103.971119,
+                    30.668449
+                  ],
+                  [
+                    103.97105,
+                    30.66938
+                  ],
+                  [
+                    103.970994,
+                    30.669497
+                  ],
+                  [
+                    103.970911,
+                    30.669597
+                  ],
+                  [
+                    103.970781,
+                    30.669687
+                  ],
+                  [
+                    103.970632,
+                    30.669735
+                  ],
+                  [
+                    103.968844,
+                    30.669731
+                  ],
+                  [
+                    103.96754,
+                    30.669729
+                  ],
+                  [
+                    103.96747,
+                    30.669718
+                  ],
+                  [
+                    103.96744,
+                    30.670259
+                  ]
+                ],
+                "type": "LineString"
+              }
+            }
+          ],
+          "notRecommended": false,
+          "evidence": "street_route_plus_station_wait_and_train_estimates",
+          "km": 2.096
+        }
+      },
+      "category": "commercial",
+      "scope": "core",
+      "phone": "18444999118",
+      "phoneNote": null,
+      "openedYear": null,
+      "openedLabel": "2023年已有营业报道",
+      "openedSource": "https://sichuan.scol.com.cn/amsc/202308/58951613.html",
+      "classificationNote": "按公开市场化月租房源筛选，未发现该店明确保租资格要求；是否有个别纳保房号需向门店确认。"
+    },
+    {
+      "id": "west_station_apartment",
+      "name": "龙湖冠寓成都西站店",
+      "shortName": "冠寓·成都西站",
+      "mapName": "成都西站店",
+      "brand": "龙湖冠寓",
+      "areaName": "成都西站",
+      "address": "成都市青羊区黄土街100号龙湖西府琅悦17号楼",
+      "summary": "起租价较低；地铁只乘1站，也要计入两端步行。",
+      "gcj": {
+        "lng": 103.969988,
+        "lat": 30.684358
+      },
+      "wgs": {
+        "lng": 103.9677867,
+        "lat": 30.6870179
+      },
+      "priceFrom": 1319,
+      "priceLabel": "品牌官网展示价",
+      "areaLabel": "28–34㎡",
+      "rooms": [
+        {
+          "roomId": "4983",
+          "area": "28㎡",
+          "rentMin": 1319,
+          "rentMax": 2303,
+          "status": "官方展示可租，指定入住日待确认",
+          "priceSourceUrl": "https://iguanyu.com/cd/guanyudetail/235/551",
+          "bookingUrl": "https://iguanyu.com/cd/guanyudetail/235/551",
+          "bookingType": "appointment",
+          "bookingLabel": "品牌官网 · 选房型预约",
+          "bookingNote": "进入官方门店页选择此房型，预约看房或咨询；提交预约可能需要手机号登录。",
+          "photos": [
+            {
+              "url": "https://goyoo-assets.longfor.com/prod/common/8mymBxGo9HM8qIxMjPTvxA.jpeg",
+              "caption": "精选阳光单间C · 官网房型参考图",
+              "sourceUrl": "https://iguanyu.com/cd/guanyudetail/235/551",
+              "visuallyChecked": true,
+              "httpStatus": 200,
+              "imageBytes": 147352,
+              "attribution": "图片来自对应品牌/租赁平台房型页面，版权归原权利人",
+              "fit": "contain",
+              "previewUrl": "https://goyoo-assets.longfor.com/prod/common/8mymBxGo9HM8qIxMjPTvxA.jpeg?x-oss-process=image/resize,s_570/interlace,1/format,jpg",
+              "previewBytes": 46808,
+              "previewHttpStatus": 200,
+              "localUrl": "images/west_station_apartment_4983_0.jpg"
+            }
+          ],
+          "photoMatch": "same_source_same_room_type",
+          "photoNote": "图片与房型、面积、租金在同一官方公开数据记录中；软装、楼层、朝向和实际空房可能不同。",
+          "bookingHttpStatus": 200,
+          "bookingCheckedDate": "2026-12-27",
+          "title": "精选阳光单间C",
+          "source": "https://iguanyu.com/cd/guanyudetail/235/551"
+        },
+        {
+          "roomId": "4984",
+          "area": "33㎡",
+          "rentMin": null,
+          "rentMax": null,
+          "status": "满租（官方展示）",
+          "priceSourceUrl": "https://iguanyu.com/cd/guanyudetail/235/551",
+          "bookingUrl": "https://iguanyu.com/cd/guanyudetail/235/551",
+          "bookingType": "appointment",
+          "bookingLabel": "品牌官网 · 选房型预约",
+          "bookingNote": "进入官方门店页选择此房型，预约看房或咨询；提交预约可能需要手机号登录。",
+          "photos": [
+            {
+              "url": "https://goyoo-assets.longfor.com/prod/common/E2y7RL2pKeGNOEiY8-Hm5g.jpeg",
+              "caption": "雅致温馨单间D · 官网房型参考图",
+              "sourceUrl": "https://iguanyu.com/cd/guanyudetail/235/551",
+              "visuallyChecked": false,
+              "httpStatus": null,
+              "imageBytes": null,
+              "attribution": "图片来自对应品牌/租赁平台房型页面，版权归原权利人",
+              "fit": "contain",
+              "previewUrl": "https://goyoo-assets.longfor.com/prod/common/E2y7RL2pKeGNOEiY8-Hm5g.jpeg?x-oss-process=image/resize,s_570/interlace,1/format,jpg",
+              "previewBytes": 49239,
+              "previewHttpStatus": 200,
+              "localUrl": "images/west_station_apartment_4984_0.jpg"
+            }
+          ],
+          "photoMatch": "same_source_same_room_type",
+          "photoNote": "图片与房型、面积、租金在同一官方公开数据记录中；软装、楼层、朝向和实际空房可能不同。",
+          "bookingHttpStatus": 200,
+          "bookingCheckedDate": "2026-12-27",
+          "title": "雅致温馨单间D",
+          "source": "https://iguanyu.com/cd/guanyudetail/235/551"
+        },
+        {
+          "roomId": "4985",
+          "area": "34㎡",
+          "rentMin": null,
+          "rentMax": null,
+          "status": "满租（官方展示）",
+          "priceSourceUrl": "https://iguanyu.com/cd/guanyudetail/235/551",
+          "bookingUrl": "https://iguanyu.com/cd/guanyudetail/235/551",
+          "bookingType": "appointment",
+          "bookingLabel": "品牌官网 · 选房型预约",
+          "bookingNote": "进入官方门店页选择此房型，预约看房或咨询；提交预约可能需要手机号登录。",
+          "photos": [
+            {
+              "url": "https://goyoo-assets.longfor.com/prod/common/vVCsxmy7dTOMZ8BnWoQ1XQ.jpeg",
+              "caption": "雅致阳光单间D · 官网房型参考图",
+              "sourceUrl": "https://iguanyu.com/cd/guanyudetail/235/551",
+              "visuallyChecked": false,
+              "httpStatus": null,
+              "imageBytes": null,
+              "attribution": "图片来自对应品牌/租赁平台房型页面，版权归原权利人",
+              "fit": "contain",
+              "previewUrl": "https://goyoo-assets.longfor.com/prod/common/vVCsxmy7dTOMZ8BnWoQ1XQ.jpeg?x-oss-process=image/resize,s_570/interlace,1/format,jpg",
+              "previewBytes": 49967,
+              "previewHttpStatus": 200,
+              "localUrl": "images/west_station_apartment_4985_0.jpg"
+            }
+          ],
+          "photoMatch": "same_source_same_room_type",
+          "photoNote": "图片与房型、面积、租金在同一官方公开数据记录中；软装、楼层、朝向和实际空房可能不同。",
+          "bookingHttpStatus": 200,
+          "bookingCheckedDate": "2026-12-27",
+          "title": "雅致阳光单间D",
+          "source": "https://iguanyu.com/cd/guanyudetail/235/551"
+        }
+      ],
+      "amenities": [
+        {
+          "label": "公区",
+          "value": "健身房、书吧、台球、会客休息区（官网列示）"
+        },
+        {
+          "label": "厨卫",
+          "value": "所查房型明确独立干湿分区卫生间；房内厨房待确认"
+        },
+        {
+          "label": "洗衣",
+          "value": "房内洗衣机配置待门店确认"
+        },
+        {
+          "label": "租期",
+          "value": "官网说明整月起租，租期与报价向门店确认"
+        }
+      ],
+      "sources": [
+        {
+          "label": "冠寓官网 · 房型",
+          "url": "https://iguanyu.com/cd/guanyudetail/235/551"
+        }
+      ],
+      "feesNote": "此处为基础月租，未确认服务费、水电和短租加价；指定日期空房需向门店确认。",
+      "priceSourceUrl": "https://iguanyu.com/cd/guanyudetail/235/551",
+      "straightKm": 1.865794096321285,
+      "metrics": {
+        "walk": {
+          "min": 39,
+          "max": 49,
+          "km": 2.899,
+          "baseMinutes": 39.07,
+          "geometry": {
+            "coordinates": [
+              [
+                103.967966,
+                30.687015
+              ],
+              [
+                103.967948,
+                30.6862
+              ],
+              [
+                103.967973,
+                30.686086
+              ],
+              [
+                103.968018,
+                30.686008
+              ],
+              [
+                103.968126,
+                30.68592
+              ],
+              [
+                103.968309,
+                30.685849
+              ],
+              [
+                103.970075,
+                30.685806
+              ],
+              [
+                103.970164,
+                30.685804
+              ],
+              [
+                103.970167,
+                30.685678
+              ],
+              [
+                103.971308,
+                30.685715
+              ],
+              [
+                103.972732,
+                30.68574
+              ],
+              [
+                103.972737,
+                30.685586
+              ],
+              [
+                103.972743,
+                30.685551
+              ],
+              [
+                103.972946,
+                30.685389
+              ],
+              [
+                103.972946,
+                30.685309
+              ],
+              [
+                103.972968,
+                30.68531
+              ],
+              [
+                103.973084,
+                30.685311
+              ],
+              [
+                103.973144,
+                30.683394
+              ],
+              [
+                103.973167,
+                30.682043
+              ],
+              [
+                103.973188,
+                30.68079
+              ],
+              [
+                103.973186,
+                30.679778
+              ],
+              [
+                103.973078,
+                30.679026
+              ],
+              [
+                103.973104,
+                30.67726
+              ],
+              [
+                103.973146,
+                30.676998
+              ],
+              [
+                103.973148,
+                30.676748
+              ],
+              [
+                103.973169,
+                30.676592
+              ],
+              [
+                103.973178,
+                30.676527
+              ],
+              [
+                103.973198,
+                30.676376
+              ],
+              [
+                103.973218,
+                30.676229
+              ],
+              [
+                103.973197,
+                30.676049
+              ],
+              [
+                103.973205,
+                30.67582
+              ],
+              [
+                103.973339,
+                30.674793
+              ],
+              [
+                103.973316,
+                30.674726
+              ],
+              [
+                103.97328,
+                30.674674
+              ],
+              [
+                103.973221,
+                30.674616
+              ],
+              [
+                103.973152,
+                30.674567
+              ],
+              [
+                103.967255,
+                30.67453
+              ],
+              [
+                103.967273,
+                30.672587
+              ],
+              [
+                103.967307,
+                30.672011
+              ],
+              [
+                103.967325,
+                30.671614
+              ],
+              [
+                103.96734,
+                30.671464
+              ],
+              [
+                103.967399,
+                30.670964
+              ],
+              [
+                103.967416,
+                30.670681
+              ],
+              [
+                103.96744,
+                30.670259
+              ]
+            ],
+            "type": "LineString"
+          },
+          "geometryKind": "road_network",
+          "source": "Valhalla / FOSSGIS / OpenStreetMap",
+          "snapOffsetM": 31.5,
+          "evidence": "cached_road_network_estimate"
+        },
+        "bike": {
+          "min": 16,
+          "max": 21,
+          "km": 3.287,
+          "baseMinutes": 13.4,
+          "geometry": {
+            "coordinates": [
+              [
+                103.967966,
+                30.687015
+              ],
+              [
+                103.967948,
+                30.6862
+              ],
+              [
+                103.967926,
+                30.686093
+              ],
+              [
+                103.967875,
+                30.686008
+              ],
+              [
+                103.967797,
+                30.685949
+              ],
+              [
+                103.967638,
+                30.685867
+              ],
+              [
+                103.9659,
+                30.685922
+              ],
+              [
+                103.965801,
+                30.685814
+              ],
+              [
+                103.964915,
+                30.683592
+              ],
+              [
+                103.964178,
+                30.681713
+              ],
+              [
+                103.963623,
+                30.68038
+              ],
+              [
+                103.96346,
+                30.679997
+              ],
+              [
+                103.963414,
+                30.679917
+              ],
+              [
+                103.963331,
+                30.679859
+              ],
+              [
+                103.963202,
+                30.679795
+              ],
+              [
+                103.962996,
+                30.679744
+              ],
+              [
+                103.961066,
+                30.680308
+              ],
+              [
+                103.960767,
+                30.680395
+              ],
+              [
+                103.959532,
+                30.680755
+              ],
+              [
+                103.959243,
+                30.680844
+              ],
+              [
+                103.95915,
+                30.680795
+              ],
+              [
+                103.9591,
+                30.680728
+              ],
+              [
+                103.959072,
+                30.680661
+              ],
+              [
+                103.959061,
+                30.680561
+              ],
+              [
+                103.959082,
+                30.680488
+              ],
+              [
+                103.95949,
+                30.680366
+              ],
+              [
+                103.959936,
+                30.680231
+              ],
+              [
+                103.961836,
+                30.679658
+              ],
+              [
+                103.962392,
+                30.67949
+              ],
+              [
+                103.963108,
+                30.67928
+              ],
+              [
+                103.963642,
+                30.679123
+              ],
+              [
+                103.964702,
+                30.678821
+              ],
+              [
+                103.965794,
+                30.678503
+              ],
+              [
+                103.96646,
+                30.678308
+              ],
+              [
+                103.967973,
+                30.677864
+              ],
+              [
+                103.968464,
+                30.677715
+              ],
+              [
+                103.967642,
+                30.675694
+              ],
+              [
+                103.967255,
+                30.67453
+              ],
+              [
+                103.967273,
+                30.672587
+              ],
+              [
+                103.967307,
+                30.672011
+              ],
+              [
+                103.967325,
+                30.671614
+              ],
+              [
+                103.96734,
+                30.671464
+              ],
+              [
+                103.967399,
+                30.670964
+              ],
+              [
+                103.967416,
+                30.670681
+              ],
+              [
+                103.96744,
+                30.670259
+              ]
+            ],
+            "type": "LineString"
+          },
+          "geometryKind": "road_network",
+          "source": "Valhalla / FOSSGIS / OpenStreetMap",
+          "snapOffsetM": 31.5,
+          "evidence": "cached_road_network_estimate"
+        },
+        "metro": {
+          "min": 30,
+          "max": 45,
+          "lineLabel": "4号线1站至中坝",
+          "stops": 1,
+          "line": 4,
+          "steps": [
+            {
+              "type": "walk",
+              "label": "公寓步行至成都西站F1口",
+              "min": 8,
+              "max": 10,
+              "detail": "约0.53 km，路网参考；实际楼门与站口有差异",
+              "geometry": {
+                "coordinates": [
+                  [
+                    103.967966,
+                    30.687015
+                  ],
+                  [
+                    103.967948,
+                    30.6862
+                  ],
+                  [
+                    103.967973,
+                    30.686086
+                  ],
+                  [
+                    103.968018,
+                    30.686008
+                  ],
+                  [
+                    103.968126,
+                    30.68592
+                  ],
+                  [
+                    103.968309,
+                    30.685849
+                  ],
+                  [
+                    103.970075,
+                    30.685806
+                  ],
+                  [
+                    103.970164,
+                    30.685804
+                  ],
+                  [
+                    103.972284,
+                    30.68587
+                  ]
+                ],
+                "type": "LineString"
+              }
+            },
+            {
+              "type": "wait",
+              "label": "进出站与候车预留",
+              "min": 7,
+              "max": 12,
+              "detail": "规划预留，非实时等车时间"
+            },
+            {
+              "type": "train",
+              "label": "4号线 · 1站到中坝",
+              "min": 2,
+              "max": 3,
+              "detail": "车内时间参考；地图为站间示意",
+              "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                  [
+                    103.9743716,
+                    30.6860712
+                  ],
+                  [
+                    103.9619278,
+                    30.6761721
+                  ]
+                ]
+              }
+            },
+            {
+              "type": "walk",
+              "label": "中坝站A口步行到东门",
+              "min": 16,
+              "max": 20,
+              "detail": "约1.16 km，仍需核对校门开放",
+              "geometry": {
+                "coordinates": [
+                  [
+                    103.961785,
+                    30.675495
+                  ],
+                  [
+                    103.961691,
+                    30.675268
+                  ],
+                  [
+                    103.961392,
+                    30.674525
+                  ],
+                  [
+                    103.96136,
+                    30.674493
+                  ],
+                  [
+                    103.96421,
+                    30.674511
+                  ],
+                  [
+                    103.967255,
+                    30.67453
+                  ],
+                  [
+                    103.967273,
+                    30.672587
+                  ],
+                  [
+                    103.967307,
+                    30.672011
+                  ],
+                  [
+                    103.967325,
+                    30.671614
+                  ],
+                  [
+                    103.96734,
+                    30.671464
+                  ],
+                  [
+                    103.967399,
+                    30.670964
+                  ],
+                  [
+                    103.967416,
+                    30.670681
+                  ],
+                  [
+                    103.96744,
+                    30.670259
+                  ]
+                ],
+                "type": "LineString"
+              }
+            }
+          ],
+          "notRecommended": false,
+          "evidence": "street_route_plus_station_wait_and_train_estimates",
+          "km": 1.688
+        }
+      },
+      "category": "commercial",
+      "scope": "core",
+      "phone": "18444999125",
+      "phoneNote": null,
+      "openedYear": null,
+      "openedLabel": "开业/翻新年份待确认",
+      "openedSource": null,
+      "classificationNote": "按公开市场化月租房源筛选，未发现该店明确保租资格要求；是否有个别纳保房号需向门店确认。"
+    },
+    {
+      "id": "qingyang_newtown",
+      "name": "龙湖冠寓成都青羊新城店",
+      "shortName": "冠寓·青羊新城",
+      "mapName": "青羊新城店",
+      "brand": "龙湖冠寓",
+      "areaName": "青羊总部基地",
+      "address": "青羊区光华北五路266号2号楼B座",
+      "summary": "同片区备选；直接步行或骑行更值得优先比较。",
+      "gcj": {
+        "lng": 103.959148,
+        "lat": 30.677562
+      },
+      "wgs": {
+        "lng": 103.9569805,
+        "lat": 30.6802524
+      },
+      "priceFrom": 1462,
+      "priceLabel": "品牌官网展示价",
+      "areaLabel": "26–47㎡",
+      "rooms": [
+        {
+          "roomId": "3752",
+          "area": "29㎡",
+          "rentMin": 1462,
+          "rentMax": 2482,
+          "status": "官方展示可租，指定入住日待确认",
+          "priceSourceUrl": "https://iguanyu.com/cd/guanyudetail/235/429",
+          "bookingUrl": "https://iguanyu.com/cd/guanyudetail/235/429",
+          "bookingType": "appointment",
+          "bookingLabel": "品牌官网 · 选房型预约",
+          "bookingNote": "进入官方门店页选择此房型，预约看房或咨询；提交预约可能需要手机号登录。",
+          "photos": [
+            {
+              "url": "https://goyoo-assets.longfor.com/prod/common/gwN6XZ5NzS49_iscXQqaQQ.jpg",
+              "caption": "舒适阳光单间D · 官网房型参考图",
+              "sourceUrl": "https://iguanyu.com/cd/guanyudetail/235/429",
+              "visuallyChecked": true,
+              "httpStatus": 200,
+              "imageBytes": 202836,
+              "attribution": "图片来自对应品牌/租赁平台房型页面，版权归原权利人",
+              "fit": "contain",
+              "previewUrl": "https://goyoo-assets.longfor.com/prod/common/gwN6XZ5NzS49_iscXQqaQQ.jpg?x-oss-process=image/resize,s_570/interlace,1/format,jpg",
+              "previewBytes": 55596,
+              "previewHttpStatus": 200,
+              "localUrl": "images/qingyang_newtown_3752_0.jpg"
+            }
+          ],
+          "photoMatch": "same_source_same_room_type",
+          "photoNote": "图片与房型、面积、租金在同一官方公开数据记录中；软装、楼层、朝向和实际空房可能不同。",
+          "bookingHttpStatus": 200,
+          "bookingCheckedDate": "2026-12-27",
+          "title": "舒适阳光单间D",
+          "source": "https://iguanyu.com/cd/guanyudetail/235/429"
+        },
+        {
+          "roomId": "3753",
+          "area": "33㎡",
+          "rentMin": 1818,
+          "rentMax": 2799,
+          "status": "官方展示可租，指定入住日待确认",
+          "priceSourceUrl": "https://iguanyu.com/cd/guanyudetail/235/429",
+          "bookingUrl": "https://iguanyu.com/cd/guanyudetail/235/429",
+          "bookingType": "appointment",
+          "bookingLabel": "品牌官网 · 选房型预约",
+          "bookingNote": "进入官方门店页选择此房型，预约看房或咨询；提交预约可能需要手机号登录。",
+          "photos": [
+            {
+              "url": "https://goyoo-assets.longfor.com/prod/common/f6PUBIUEMVXwJhWocHKMmw.jpg",
+              "caption": "精选阳光单间D · 官网房型参考图",
+              "sourceUrl": "https://iguanyu.com/cd/guanyudetail/235/429",
+              "visuallyChecked": false,
+              "httpStatus": 200,
+              "imageBytes": 98725,
+              "attribution": "图片来自对应品牌/租赁平台房型页面，版权归原权利人",
+              "fit": "contain",
+              "previewUrl": "https://goyoo-assets.longfor.com/prod/common/f6PUBIUEMVXwJhWocHKMmw.jpg?x-oss-process=image/resize,s_570/interlace,1/format,jpg",
+              "previewBytes": 43739,
+              "previewHttpStatus": 200,
+              "localUrl": "images/qingyang_newtown_3753_0.jpg"
+            }
+          ],
+          "photoMatch": "same_source_same_room_type",
+          "photoNote": "图片与房型、面积、租金在同一官方公开数据记录中；软装、楼层、朝向和实际空房可能不同。",
+          "bookingHttpStatus": 200,
+          "bookingCheckedDate": "2026-12-27",
+          "title": "精选阳光单间D",
+          "source": "https://iguanyu.com/cd/guanyudetail/235/429"
+        },
+        {
+          "roomId": "3755",
+          "area": "35㎡",
+          "rentMin": 1871,
+          "rentMax": 2806,
+          "status": "官方展示可租，指定入住日待确认",
+          "priceSourceUrl": "https://iguanyu.com/cd/guanyudetail/235/429",
+          "bookingUrl": "https://iguanyu.com/cd/guanyudetail/235/429",
+          "bookingType": "appointment",
+          "bookingLabel": "品牌官网 · 选房型预约",
+          "bookingNote": "进入官方门店页选择此房型，预约看房或咨询；提交预约可能需要手机号登录。",
+          "photos": [
+            {
+              "url": "https://goyoo-assets.longfor.com/prod/common/nfcP2f6Q7HKxnNnRdiUfgQ.jpg",
+              "caption": "精选温馨单间D · 官网房型参考图",
+              "sourceUrl": "https://iguanyu.com/cd/guanyudetail/235/429",
+              "visuallyChecked": false,
+              "httpStatus": 200,
+              "imageBytes": 16444192,
+              "attribution": "图片来自对应品牌/租赁平台房型页面，版权归原权利人",
+              "fit": "contain",
+              "previewUrl": "https://goyoo-assets.longfor.com/prod/common/nfcP2f6Q7HKxnNnRdiUfgQ.jpg?x-oss-process=image/resize,s_570/interlace,1/format,jpg",
+              "previewBytes": 149203,
+              "previewHttpStatus": 200,
+              "localUrl": "images/qingyang_newtown_3755_0.jpg"
+            }
+          ],
+          "photoMatch": "same_source_same_room_type",
+          "photoNote": "图片与房型、面积、租金在同一官方公开数据记录中；软装、楼层、朝向和实际空房可能不同。",
+          "bookingHttpStatus": 200,
+          "bookingCheckedDate": "2026-12-27",
+          "title": "精选温馨单间D",
+          "source": "https://iguanyu.com/cd/guanyudetail/235/429"
+        },
+        {
+          "roomId": "3751",
+          "area": "26㎡",
+          "rentMin": null,
+          "rentMax": null,
+          "status": "满租（官方展示）",
+          "priceSourceUrl": "https://iguanyu.com/cd/guanyudetail/235/429",
+          "bookingUrl": "https://iguanyu.com/cd/guanyudetail/235/429",
+          "bookingType": "appointment",
+          "bookingLabel": "品牌官网 · 选房型预约",
+          "bookingNote": "进入官方门店页选择此房型，预约看房或咨询；提交预约可能需要手机号登录。",
+          "photos": [
+            {
+              "url": "https://goyoo-assets.longfor.com/prod/common/ws2f5-K4D1xcnIGZuriGDw.jpg",
+              "caption": "舒适阳光单间C · 官网房型参考图",
+              "sourceUrl": "https://iguanyu.com/cd/guanyudetail/235/429",
+              "visuallyChecked": false,
+              "httpStatus": null,
+              "imageBytes": null,
+              "attribution": "图片来自对应品牌/租赁平台房型页面，版权归原权利人",
+              "fit": "contain",
+              "previewUrl": "https://goyoo-assets.longfor.com/prod/common/ws2f5-K4D1xcnIGZuriGDw.jpg?x-oss-process=image/resize,s_570/interlace,1/format,jpg",
+              "previewBytes": 53356,
+              "previewHttpStatus": 200,
+              "localUrl": "images/qingyang_newtown_3751_0.jpg"
+            }
+          ],
+          "photoMatch": "same_source_same_room_type",
+          "photoNote": "图片与房型、面积、租金在同一官方公开数据记录中；软装、楼层、朝向和实际空房可能不同。",
+          "bookingHttpStatus": 200,
+          "bookingCheckedDate": "2026-12-27",
+          "title": "舒适阳光单间C",
+          "source": "https://iguanyu.com/cd/guanyudetail/235/429"
+        }
+      ],
+      "amenities": [
+        {
+          "label": "公区",
+          "value": "健身房、书吧、台球、会客休息区（官网列示）"
+        },
+        {
+          "label": "厨卫",
+          "value": "具体房内厨房、卫浴配置请按租赁房号确认"
+        },
+        {
+          "label": "洗衣",
+          "value": "合作租赁页所查房型配洗衣机；不代表全部房型"
+        }
+      ],
+      "sources": [
+        {
+          "label": "冠寓官网 · 房型",
+          "url": "https://iguanyu.com/cd/guanyudetail/235/429"
+        },
+        {
+          "label": "租期与房内配套",
+          "url": "https://www.ziroomapartment.com/houseType/getDetail/2c929d8e90e40fd2019294a6f9016e96.html"
+        }
+      ],
+      "feesNote": "此处为基础月租，未确认服务费、水电和短租加价；指定日期空房需向门店确认。",
+      "priceSourceUrl": "https://iguanyu.com/cd/guanyudetail/235/429",
+      "straightKm": 1.486307771928925,
+      "metrics": {
+        "walk": {
+          "min": 28,
+          "max": 36,
+          "km": 1.98,
+          "baseMinutes": 26.6,
+          "geometry": {
+            "coordinates": [
+              [
+                103.957299,
+                30.68104
+              ],
+              [
+                103.957753,
+                30.680904
+              ],
+              [
+                103.95787,
+                30.680866
+              ],
+              [
+                103.958327,
+                30.680718
+              ],
+              [
+                103.958496,
+                30.680663
+              ],
+              [
+                103.958933,
+                30.680532
+              ],
+              [
+                103.959082,
+                30.680488
+              ],
+              [
+                103.95949,
+                30.680366
+              ],
+              [
+                103.959936,
+                30.680231
+              ],
+              [
+                103.961836,
+                30.679658
+              ],
+              [
+                103.962392,
+                30.67949
+              ],
+              [
+                103.963108,
+                30.67928
+              ],
+              [
+                103.963642,
+                30.679123
+              ],
+              [
+                103.964702,
+                30.678821
+              ],
+              [
+                103.965794,
+                30.678503
+              ],
+              [
+                103.96646,
+                30.678308
+              ],
+              [
+                103.967973,
+                30.677864
+              ],
+              [
+                103.968464,
+                30.677715
+              ],
+              [
+                103.967642,
+                30.675694
+              ],
+              [
+                103.967255,
+                30.67453
+              ],
+              [
+                103.967273,
+                30.672587
+              ],
+              [
+                103.967307,
+                30.672011
+              ],
+              [
+                103.967325,
+                30.671614
+              ],
+              [
+                103.96734,
+                30.671464
+              ],
+              [
+                103.967399,
+                30.670964
+              ],
+              [
+                103.967416,
+                30.670681
+              ],
+              [
+                103.96744,
+                30.670259
+              ]
+            ],
+            "type": "LineString"
+          },
+          "geometryKind": "road_network",
+          "source": "Valhalla / FOSSGIS / OpenStreetMap",
+          "snapOffsetM": 107.10000000000001,
+          "evidence": "cached_road_network_estimate"
+        },
+        "bike": {
+          "min": 12,
+          "max": 16,
+          "km": 1.98,
+          "baseMinutes": 8.11,
+          "geometry": {
+            "coordinates": [
+              [
+                103.957299,
+                30.68104
+              ],
+              [
+                103.957753,
+                30.680904
+              ],
+              [
+                103.95787,
+                30.680866
+              ],
+              [
+                103.958327,
+                30.680718
+              ],
+              [
+                103.958496,
+                30.680663
+              ],
+              [
+                103.958933,
+                30.680532
+              ],
+              [
+                103.959082,
+                30.680488
+              ],
+              [
+                103.95949,
+                30.680366
+              ],
+              [
+                103.959936,
+                30.680231
+              ],
+              [
+                103.961836,
+                30.679658
+              ],
+              [
+                103.962392,
+                30.67949
+              ],
+              [
+                103.963108,
+                30.67928
+              ],
+              [
+                103.963642,
+                30.679123
+              ],
+              [
+                103.964702,
+                30.678821
+              ],
+              [
+                103.965794,
+                30.678503
+              ],
+              [
+                103.96646,
+                30.678308
+              ],
+              [
+                103.967973,
+                30.677864
+              ],
+              [
+                103.968464,
+                30.677715
+              ],
+              [
+                103.967642,
+                30.675694
+              ],
+              [
+                103.967255,
+                30.67453
+              ],
+              [
+                103.967273,
+                30.672587
+              ],
+              [
+                103.967307,
+                30.672011
+              ],
+              [
+                103.967325,
+                30.671614
+              ],
+              [
+                103.96734,
+                30.671464
+              ],
+              [
+                103.967399,
+                30.670964
+              ],
+              [
+                103.967416,
+                30.670681
+              ],
+              [
+                103.96744,
+                30.670259
+              ]
+            ],
+            "type": "LineString"
+          },
+          "geometryKind": "road_network",
+          "source": "Valhalla / FOSSGIS / OpenStreetMap",
+          "snapOffsetM": 107.10000000000001,
+          "evidence": "cached_road_network_estimate"
+        },
+        "metro": {
+          "notRecommended": true,
+          "lineLabel": "同片区，直接步行优先",
+          "min": null,
+          "max": null
+        }
+      },
+      "category": "commercial",
+      "scope": "core",
+      "phone": "18428941715",
+      "phoneNote": null,
+      "openedYear": null,
+      "openedLabel": "开业/翻新年份待确认",
+      "openedSource": null,
+      "classificationNote": "按公开市场化月租房源筛选，未发现该店明确保租资格要求；是否有个别纳保房号需向门店确认。"
+    },
+    {
+      "id": "huansi",
+      "name": "龙湖冠寓成都武侯欢肆店",
+      "shortName": "冠寓·武侯欢肆",
+      "mapName": "武侯欢肆店",
+      "brand": "龙湖冠寓",
+      "areaName": "武青南路",
+      "address": "四川省成都市武侯区来凤五路56号4栋1层、3–9层",
+      "summary": "9号线2站到培风；门店公共厨房已核实。",
+      "gcj": {
+        "lng": 103.984605,
+        "lat": 30.621371
+      },
+      "wgs": {
+        "lng": 103.9823562,
+        "lat": 30.6240169
+      },
+      "priceFrom": 1518,
+      "priceLabel": "品牌官网展示价",
+      "areaLabel": "22–24㎡",
+      "rooms": [
+        {
+          "roomId": "6290",
+          "area": "22–24㎡",
+          "rentMin": 1640,
+          "rentMax": 2342,
+          "status": "官方展示可租，指定入住日待确认",
+          "priceSourceUrl": "https://www.iguanyu.com/cd/guanyudetail/235/454",
+          "bookingUrl": "https://www.iguanyu.com/cd/guanyudetail/235/454",
+          "bookingType": "appointment",
+          "bookingLabel": "品牌官网 · 选房型预约",
+          "bookingNote": "进入官方门店页选择此房型，预约看房或咨询；提交预约可能需要手机号登录。",
+          "photos": [
+            {
+              "url": "https://goyoo-assets.longfor.com/prod/common/TaJiwf8auaxV9N9a2UAYZw.jpg",
+              "caption": "轻奢阳光单间B · 官网房型参考图",
+              "sourceUrl": "https://www.iguanyu.com/cd/guanyudetail/235/454",
+              "visuallyChecked": false,
+              "httpStatus": 200,
+              "imageBytes": 12603264,
+              "attribution": "图片来自对应品牌/租赁平台房型页面，版权归原权利人",
+              "fit": "contain",
+              "previewUrl": "https://goyoo-assets.longfor.com/prod/common/TaJiwf8auaxV9N9a2UAYZw.jpg?x-oss-process=image/resize,s_570/interlace,1/format,jpg",
+              "previewBytes": 121940,
+              "previewHttpStatus": 200,
+              "localUrl": "images/huansi_6290_0.jpg"
+            }
+          ],
+          "photoMatch": "same_source_same_room_type",
+          "photoNote": "图片与房型、面积、租金在同一官方公开数据记录中；软装、楼层、朝向和实际空房可能不同。",
+          "bookingHttpStatus": 200,
+          "bookingCheckedDate": "2026-12-27",
+          "title": "轻奢阳光单间B",
+          "source": "https://www.iguanyu.com/cd/guanyudetail/235/454"
+        },
+        {
+          "roomId": "4118",
+          "area": "24㎡",
+          "rentMin": 1518,
+          "rentMax": 2202,
+          "status": "官方展示可租，指定入住日待确认",
+          "priceSourceUrl": "https://www.iguanyu.com/cd/guanyudetail/235/454",
+          "bookingUrl": "https://www.iguanyu.com/cd/guanyudetail/235/454",
+          "bookingType": "appointment",
+          "bookingLabel": "品牌官网 · 选房型预约",
+          "bookingNote": "进入官方门店页选择此房型，预约看房或咨询；提交预约可能需要手机号登录。",
+          "photos": [
+            {
+              "url": "https://goyoo-assets.longfor.com/prod/common/ap4P4-4HphNAmrIn7dyrcA.jpg",
+              "caption": "舒适阳光单间B · 官网房型参考图",
+              "sourceUrl": "https://www.iguanyu.com/cd/guanyudetail/235/454",
+              "visuallyChecked": true,
+              "httpStatus": 200,
+              "imageBytes": 430271,
+              "attribution": "图片来自对应品牌/租赁平台房型页面，版权归原权利人",
+              "fit": "contain",
+              "previewUrl": "https://goyoo-assets.longfor.com/prod/common/ap4P4-4HphNAmrIn7dyrcA.jpg?x-oss-process=image/resize,s_570/interlace,1/format,jpg",
+              "previewBytes": 15331,
+              "previewHttpStatus": 200,
+              "localUrl": "images/huansi_4118_0.jpg"
+            }
+          ],
+          "photoMatch": "same_source_same_room_type",
+          "photoNote": "图片与房型、面积、租金在同一官方公开数据记录中；软装、楼层、朝向和实际空房可能不同。",
+          "bookingHttpStatus": 200,
+          "bookingCheckedDate": "2026-12-27",
+          "title": "舒适阳光单间B",
+          "source": "https://www.iguanyu.com/cd/guanyudetail/235/454"
+        }
+      ],
+      "amenities": [
+        {
+          "label": "做饭",
+          "value": "公共厨房；独立厨房待确认"
+        },
+        {
+          "label": "洗衣",
+          "value": "合作平台 C 房型已确认有房内洗衣机；本页 B 房型待确认"
+        },
+        {
+          "label": "公区",
+          "value": "公共厨房、健身房、台球区、公共客厅、书吧"
+        },
+        {
+          "label": "租期",
+          "value": "合作租赁页列1–11个月短租或一年长租"
+        }
+      ],
+      "sources": [
+        {
+          "label": "品牌官网",
+          "url": "https://www.iguanyu.com/cd/guanyudetail/235/454"
+        },
+        {
+          "label": "房内设施与租期",
+          "url": "https://www.ziroomapartment.com/houseType/getDetail/2c924093930569cb01932deb7f062413.html"
+        }
+      ],
+      "feesNote": "具体租期、付款方式、服务费、水电和押金以门店书面报价及合同为准；没有核实全包月费用。",
+      "priceSourceUrl": "https://www.iguanyu.com/cd/guanyudetail/235/454",
+      "straightKm": 5.338249853143497,
+      "metrics": {
+        "walk": {
+          "min": 81,
+          "max": 99,
+          "km": 5.896,
+          "baseMinutes": 82.31,
+          "geometry": {
+            "coordinates": [
+              [
+                103.982882,
+                30.624007
+              ],
+              [
+                103.982906,
+                30.624905
+              ],
+              [
+                103.982753,
+                30.625519
+              ],
+              [
+                103.982625,
+                30.62582
+              ],
+              [
+                103.98269,
+                30.625848
+              ],
+              [
+                103.982802,
+                30.625897
+              ],
+              [
+                103.9821,
+                30.628157
+              ],
+              [
+                103.981711,
+                30.629354
+              ],
+              [
+                103.981402,
+                30.630379
+              ],
+              [
+                103.981379,
+                30.63045
+              ],
+              [
+                103.980607,
+                30.632881
+              ],
+              [
+                103.979886,
+                30.635124
+              ],
+              [
+                103.979861,
+                30.635206
+              ],
+              [
+                103.979188,
+                30.637334
+              ],
+              [
+                103.978633,
+                30.639121
+              ],
+              [
+                103.978604,
+                30.63921
+              ],
+              [
+                103.977932,
+                30.641306
+              ],
+              [
+                103.97776,
+                30.64184
+              ],
+              [
+                103.977614,
+                30.642297
+              ],
+              [
+                103.977585,
+                30.642388
+              ],
+              [
+                103.977316,
+                30.643241
+              ],
+              [
+                103.976648,
+                30.645324
+              ],
+              [
+                103.9761,
+                30.647056
+              ],
+              [
+                103.976003,
+                30.647411
+              ],
+              [
+                103.975903,
+                30.647385
+              ],
+              [
+                103.975851,
+                30.647661
+              ],
+              [
+                103.975841,
+                30.647995
+              ],
+              [
+                103.975727,
+                30.64899
+              ],
+              [
+                103.975643,
+                30.650425
+              ],
+              [
+                103.975586,
+                30.651214
+              ],
+              [
+                103.975539,
+                30.65186
+              ],
+              [
+                103.9755,
+                30.652729
+              ],
+              [
+                103.975476,
+                30.653332
+              ],
+              [
+                103.975332,
+                30.655316
+              ],
+              [
+                103.97526,
+                30.656441
+              ],
+              [
+                103.975194,
+                30.657514
+              ],
+              [
+                103.975157,
+                30.658057
+              ],
+              [
+                103.975118,
+                30.658913
+              ],
+              [
+                103.975029,
+                30.660429
+              ],
+              [
+                103.975014,
+                30.660699
+              ],
+              [
+                103.974915,
+                30.662512
+              ],
+              [
+                103.974911,
+                30.662572
+              ],
+              [
+                103.97485,
+                30.663573
+              ],
+              [
+                103.974783,
+                30.664666
+              ],
+              [
+                103.974773,
+                30.664776
+              ],
+              [
+                103.974561,
+                30.666566
+              ],
+              [
+                103.974272,
+                30.668472
+              ],
+              [
+                103.972461,
+                30.668459
+              ],
+              [
+                103.971119,
+                30.668449
+              ],
+              [
+                103.97105,
+                30.66938
+              ],
+              [
+                103.970994,
+                30.669497
+              ],
+              [
+                103.970911,
+                30.669597
+              ],
+              [
+                103.970781,
+                30.669687
+              ],
+              [
+                103.970632,
+                30.669735
+              ],
+              [
+                103.968844,
+                30.669731
+              ],
+              [
+                103.96754,
+                30.669729
+              ],
+              [
+                103.96747,
+                30.669718
+              ],
+              [
+                103.96744,
+                30.670259
+              ]
+            ],
+            "type": "LineString"
+          },
+          "geometryKind": "road_network",
+          "source": "Valhalla / FOSSGIS / OpenStreetMap",
+          "snapOffsetM": 64.7,
+          "evidence": "cached_road_network_estimate"
+        },
+        "bike": {
+          "min": 33,
+          "max": 42,
+          "km": 7.381,
+          "baseMinutes": 30.68,
+          "geometry": {
+            "coordinates": [
+              [
+                103.982882,
+                30.624007
+              ],
+              [
+                103.982868,
+                30.623469
+              ],
+              [
+                103.982688,
+                30.623431
+              ],
+              [
+                103.982139,
+                30.623172
+              ],
+              [
+                103.98089,
+                30.622606
+              ],
+              [
+                103.980811,
+                30.622571
+              ],
+              [
+                103.980769,
+                30.622551
+              ],
+              [
+                103.980692,
+                30.622516
+              ],
+              [
+                103.980571,
+                30.622462
+              ],
+              [
+                103.978963,
+                30.621733
+              ],
+              [
+                103.978763,
+                30.621636
+              ],
+              [
+                103.978669,
+                30.62159
+              ],
+              [
+                103.978165,
+                30.621346
+              ],
+              [
+                103.975334,
+                30.620125
+              ],
+              [
+                103.975259,
+                30.620402
+              ],
+              [
+                103.974579,
+                30.621535
+              ],
+              [
+                103.974109,
+                30.622304
+              ],
+              [
+                103.973692,
+                30.622985
+              ],
+              [
+                103.973461,
+                30.623203
+              ],
+              [
+                103.973012,
+                30.623963
+              ],
+              [
+                103.972932,
+                30.624099
+              ],
+              [
+                103.972732,
+                30.624344
+              ],
+              [
+                103.972481,
+                30.624771
+              ],
+              [
+                103.97238,
+                30.624941
+              ],
+              [
+                103.972259,
+                30.625146
+              ],
+              [
+                103.971767,
+                30.62598
+              ],
+              [
+                103.971598,
+                30.626286
+              ],
+              [
+                103.971491,
+                30.626482
+              ],
+              [
+                103.971419,
+                30.626589
+              ],
+              [
+                103.971177,
+                30.627001
+              ],
+              [
+                103.969975,
+                30.628924
+              ],
+              [
+                103.969508,
+                30.629764
+              ],
+              [
+                103.969319,
+                30.630075
+              ],
+              [
+                103.969207,
+                30.630259
+              ],
+              [
+                103.96914,
+                30.63036
+              ],
+              [
+                103.968841,
+                30.63083
+              ],
+              [
+                103.966782,
+                30.634256
+              ],
+              [
+                103.966639,
+                30.634475
+              ],
+              [
+                103.966604,
+                30.634529
+              ],
+              [
+                103.966501,
+                30.634673
+              ],
+              [
+                103.966443,
+                30.63477
+              ],
+              [
+                103.966222,
+                30.635139
+              ],
+              [
+                103.965599,
+                30.636178
+              ],
+              [
+                103.965571,
+                30.636225
+              ],
+              [
+                103.9653,
+                30.636675
+              ],
+              [
+                103.964978,
+                30.637209
+              ],
+              [
+                103.964849,
+                30.637423
+              ],
+              [
+                103.964682,
+                30.637763
+              ],
+              [
+                103.96464,
+                30.637848
+              ],
+              [
+                103.96442,
+                30.638392
+              ],
+              [
+                103.964206,
+                30.639043
+              ],
+              [
+                103.964005,
+                30.639719
+              ],
+              [
+                103.963945,
+                30.639933
+              ],
+              [
+                103.96393,
+                30.639984
+              ],
+              [
+                103.963874,
+                30.640152
+              ],
+              [
+                103.963843,
+                30.640255
+              ],
+              [
+                103.963716,
+                30.640678
+              ],
+              [
+                103.963646,
+                30.640909
+              ],
+              [
+                103.962834,
+                30.643601
+              ],
+              [
+                103.962704,
+                30.643998
+              ],
+              [
+                103.962609,
+                30.64428
+              ],
+              [
+                103.962484,
+                30.644714
+              ],
+              [
+                103.961842,
+                30.64694
+              ],
+              [
+                103.961482,
+                30.647992
+              ],
+              [
+                103.961235,
+                30.648764
+              ],
+              [
+                103.961229,
+                30.648798
+              ],
+              [
+                103.961186,
+                30.649042
+              ],
+              [
+                103.961165,
+                30.649205
+              ],
+              [
+                103.961125,
+                30.649589
+              ],
+              [
+                103.961094,
+                30.650054
+              ],
+              [
+                103.961113,
+                30.650413
+              ],
+              [
+                103.961118,
+                30.650836
+              ],
+              [
+                103.961155,
+                30.651216
+              ],
+              [
+                103.961164,
+                30.651621
+              ],
+              [
+                103.961157,
+                30.652179
+              ],
+              [
+                103.961135,
+                30.654227
+              ],
+              [
+                103.961095,
+                30.656413
+              ],
+              [
+                103.961074,
+                30.65757
+              ],
+              [
+                103.961061,
+                30.658907
+              ],
+              [
+                103.96105,
+                30.660078
+              ],
+              [
+                103.961021,
+                30.661774
+              ],
+              [
+                103.96102,
+                30.66251
+              ],
+              [
+                103.961017,
+                30.664173
+              ],
+              [
+                103.960977,
+                30.665679
+              ],
+              [
+                103.96097,
+                30.665821
+              ],
+              [
+                103.960965,
+                30.666158
+              ],
+              [
+                103.960954,
+                30.668377
+              ],
+              [
+                103.966231,
+                30.668414
+              ],
+              [
+                103.967571,
+                30.668424
+              ],
+              [
+                103.96747,
+                30.669718
+              ],
+              [
+                103.96744,
+                30.670259
+              ]
+            ],
+            "type": "LineString"
+          },
+          "geometryKind": "road_network",
+          "source": "Valhalla / FOSSGIS / OpenStreetMap",
+          "snapOffsetM": 64.7,
+          "evidence": "cached_road_network_estimate"
+        },
+        "metro": {
+          "min": 35,
+          "max": 50,
+          "lineLabel": "9号线2站至培风",
+          "stops": 2,
+          "line": 9,
+          "steps": [
+            {
+              "type": "walk",
+              "label": "公寓步行至武青南路站B口",
+              "min": 8,
+              "max": 10,
+              "detail": "约0.42 km，路网参考；实际楼门与站口有差异",
+              "geometry": {
+                "coordinates": [
+                  [
+                    103.982882,
+                    30.624007
+                  ],
+                  [
+                    103.982906,
+                    30.624905
+                  ],
+                  [
+                    103.982753,
+                    30.625519
+                  ],
+                  [
+                    103.982942,
+                    30.625612
+                  ],
+                  [
+                    103.98438,
+                    30.626237
+                  ],
+                  [
+                    103.983858,
+                    30.625803
+                  ],
+                  [
+                    103.983813,
+                    30.625747
+                  ]
+                ],
+                "type": "LineString"
+              }
+            },
+            {
+              "type": "wait",
+              "label": "进出站与候车预留",
+              "min": 7,
+              "max": 12,
+              "detail": "规划预留，非实时等车时间"
+            },
+            {
+              "type": "train",
+              "label": "9号线 · 2站到培风",
+              "min": 4,
+              "max": 5,
+              "detail": "车内时间参考；地图为站间示意",
+              "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                  [
+                    103.9828295,
+                    30.6257678
+                  ],
+                  [
+                    103.9759039,
+                    30.6486804
+                  ],
+                  [
+                    103.9749416,
+                    30.6639016
+                  ]
+                ]
+              }
+            },
+            {
+              "type": "walk",
+              "label": "培风站E口步行到东门",
+              "min": 17,
+              "max": 21,
+              "detail": "约1.18 km，仍需核对校门开放",
+              "geometry": {
+                "coordinates": [
+                  [
+                    103.973755,
+                    30.664655
+                  ],
+                  [
+                    103.971341,
+                    30.66463
+                  ],
+                  [
+                    103.971332,
+                    30.664734
+                  ],
+                  [
+                    103.971317,
+                    30.664997
+                  ],
+                  [
+                    103.971229,
+                    30.666546
+                  ],
+                  [
+                    103.971119,
+                    30.668449
+                  ],
+                  [
+                    103.97105,
+                    30.66938
+                  ],
+                  [
+                    103.970994,
+                    30.669497
+                  ],
+                  [
+                    103.970911,
+                    30.669597
+                  ],
+                  [
+                    103.970781,
+                    30.669687
+                  ],
+                  [
+                    103.970632,
+                    30.669735
+                  ],
+                  [
+                    103.968844,
+                    30.669731
+                  ],
+                  [
+                    103.96754,
+                    30.669729
+                  ],
+                  [
+                    103.96747,
+                    30.669718
+                  ],
+                  [
+                    103.96744,
+                    30.670259
+                  ]
+                ],
+                "type": "LineString"
+              }
+            }
+          ],
+          "notRecommended": false,
+          "evidence": "street_route_plus_station_wait_and_train_estimates",
+          "km": 1.606
+        }
+      },
+      "category": "commercial",
+      "scope": "core",
+      "phone": "17882984881",
+      "phoneNote": null,
+      "openedYear": 2020,
+      "openedLabel": "2020年11月原武侯星悦荟店开业；2025年商业街区焕新，房内翻新待确认",
+      "openedSource": "https://www.jiemian.com/article/5296365.html",
+      "classificationNote": "按公开市场化月租房源筛选，未发现该店明确保租资格要求；是否有个别纳保房号需向门店确认。"
+    },
+    {
+      "id": "youmi",
+      "name": "成都武青南路柚米寓",
+      "shortName": "柚米寓·武青南路",
+      "mapName": "武青南路柚米",
+      "brand": "瓴寓 · 柚米寓",
+      "areaName": "武青南路",
+      "address": "四川省成都市武侯区武科西一路3号",
+      "summary": "所查房型有室内厨房配套；9号线2站到培风。",
+      "gcj": {
+        "lng": 103.98255,
+        "lat": 30.624315
+      },
+      "wgs": {
+        "lng": 103.9803084,
+        "lat": 30.6269658
+      },
+      "priceFrom": 1484,
+      "priceLabel": "合作租赁平台展示价（服务费另计）",
+      "areaLabel": "26 / 35㎡",
+      "rooms": [
+        {
+          "roomId": "2c923abf95a3702b019670f57571276d",
+          "area": "26㎡",
+          "rentMin": 1484,
+          "rentMax": 1599,
+          "status": "平台展示可签约，空房待确认",
+          "priceSourceUrl": "https://www.ziroomapartment.com/houseType/getDetail/2c923abf95a3702b019670f57571276d.html",
+          "bookingUrl": "https://www.ziroomapartment.com/houseType/getDetail/2c923abf95a3702b019670f57571276d.html",
+          "bookingType": "appointment",
+          "bookingLabel": "打开对应房型 · 预约租住",
+          "bookingNote": "该页显示可租房号和预约看房/联系管家入口；预约或签约可能需要手机号/自如APP，未验证直接在线支付订房。",
+          "photos": [
+            {
+              "url": "https://rent-cdn.ziroom.com/007qp/9ead31f8ad1c4ad3911ee6b8a20feecb.jpg",
+              "caption": "简约整租一室 小户型 · 平台房型照片1",
+              "sourceUrl": "https://www.ziroomapartment.com/houseType/getDetail/2c923abf95a3702b019670f57571276d.html",
+              "visuallyChecked": true,
+              "httpStatus": 200,
+              "imageBytes": 132357,
+              "attribution": "图片来自对应品牌/租赁平台房型页面，版权归原权利人",
+              "fit": "contain",
+              "localUrl": "images/youmi_2c923abf95a3702b019670f57571276d_0.jpg"
+            },
+            {
+              "url": "https://rent-cdn.ziroom.com/007qp/052ceeae553f4792bbb97e951637d2b3.jpg",
+              "caption": "简约整租一室 小户型 · 平台房型照片2",
+              "sourceUrl": "https://www.ziroomapartment.com/houseType/getDetail/2c923abf95a3702b019670f57571276d.html",
+              "visuallyChecked": false,
+              "httpStatus": 200,
+              "imageBytes": 80639,
+              "attribution": "图片来自对应品牌/租赁平台房型页面，版权归原权利人",
+              "fit": "contain",
+              "localUrl": "images/youmi_2c923abf95a3702b019670f57571276d_1.jpg"
+            },
+            {
+              "url": "https://rent-cdn.ziroom.com/007qp/cf450f2f03f541e495d1fe3644983072.jpg",
+              "caption": "简约整租一室 小户型 · 平台房型照片3",
+              "sourceUrl": "https://www.ziroomapartment.com/houseType/getDetail/2c923abf95a3702b019670f57571276d.html",
+              "visuallyChecked": false,
+              "httpStatus": 200,
+              "imageBytes": 126189,
+              "attribution": "图片来自对应品牌/租赁平台房型页面，版权归原权利人",
+              "fit": "contain",
+              "localUrl": "images/youmi_2c923abf95a3702b019670f57571276d_2.jpg"
+            }
+          ],
+          "photoMatch": "same_source_same_room_type",
+          "photoNote": "对应房型页相册；未确认与某个指定可租房号逐一相同。",
+          "feesNote": "服务费另计，水电押金以合同报价为准。",
+          "bookingHttpStatus": 200,
+          "bookingCheckedDate": "2026-12-27",
+          "title": "简约整租一室 小户型",
+          "source": "https://www.ziroomapartment.com/houseType/getDetail/2c923abf95a3702b019670f57571276d.html"
+        },
+        {
+          "roomId": "2c92c086979053b50197b43f01f03b0e",
+          "area": "35㎡",
+          "rentMin": 1870,
+          "rentMax": 1870,
+          "status": "平台展示可签约，空房待确认",
+          "priceSourceUrl": "https://www.ziroomapartment.com/houseType/getDetail/2c92c086979053b50197b43f01f03b0e.html",
+          "bookingUrl": "https://www.ziroomapartment.com/houseType/getDetail/2c92c086979053b50197b43f01f03b0e.html",
+          "bookingType": "appointment",
+          "bookingLabel": "打开对应房型 · 预约租住",
+          "bookingNote": "该页显示可租房号和预约看房/联系管家入口；预约或签约可能需要手机号/自如APP，未验证直接在线支付订房。",
+          "photos": [
+            {
+              "url": "https://rent-cdn.ziroom.com/007qp/f672d92afad44021a5779417e77fc43a.jpg",
+              "caption": "简约大户型中窗 · 平台房型照片1",
+              "sourceUrl": "https://www.ziroomapartment.com/houseType/getDetail/2c92c086979053b50197b43f01f03b0e.html",
+              "visuallyChecked": false,
+              "httpStatus": 200,
+              "imageBytes": 240315,
+              "attribution": "图片来自对应品牌/租赁平台房型页面，版权归原权利人",
+              "fit": "contain",
+              "localUrl": "images/youmi_2c92c086979053b50197b43f01f03b0e_0.jpg"
+            },
+            {
+              "url": "https://rent-cdn.ziroom.com/007qp/517b7cce9ed942f2b9fe88b7f67b7e04.jpg",
+              "caption": "简约大户型中窗 · 平台房型照片2",
+              "sourceUrl": "https://www.ziroomapartment.com/houseType/getDetail/2c92c086979053b50197b43f01f03b0e.html",
+              "visuallyChecked": false,
+              "httpStatus": 200,
+              "imageBytes": 220719,
+              "attribution": "图片来自对应品牌/租赁平台房型页面，版权归原权利人",
+              "fit": "contain",
+              "localUrl": "images/youmi_2c92c086979053b50197b43f01f03b0e_1.jpg"
+            },
+            {
+              "url": "https://rent-cdn.ziroom.com/007qp/4ed33108c92649f8a106463bfbd34374.jpg",
+              "caption": "简约大户型中窗 · 平台房型照片3",
+              "sourceUrl": "https://www.ziroomapartment.com/houseType/getDetail/2c92c086979053b50197b43f01f03b0e.html",
+              "visuallyChecked": false,
+              "httpStatus": 200,
+              "imageBytes": 195439,
+              "attribution": "图片来自对应品牌/租赁平台房型页面，版权归原权利人",
+              "fit": "contain",
+              "localUrl": "images/youmi_2c92c086979053b50197b43f01f03b0e_2.jpg"
+            }
+          ],
+          "photoMatch": "same_source_same_room_type",
+          "photoNote": "对应房型页相册；未确认与某个指定可租房号逐一相同。",
+          "feesNote": "服务费另计，水电押金以合同报价为准。",
+          "bookingHttpStatus": 200,
+          "bookingCheckedDate": "2026-12-27",
+          "title": "简约大户型中窗",
+          "source": "https://www.ziroomapartment.com/houseType/getDetail/2c92c086979053b50197b43f01f03b0e.html"
+        }
+      ],
+      "amenities": [
+        {
+          "label": "做饭",
+          "value": "所查房型有室内厨房配套；灶具规则待确认"
+        },
+        {
+          "label": "洗衣",
+          "value": "所查房型有房内洗衣机"
+        },
+        {
+          "label": "公区",
+          "value": "健身房、阅读区、观影区、休息区、活动区"
+        },
+        {
+          "label": "租期",
+          "value": "合作租赁页列1–11个月短租或一年长租"
+        }
+      ],
+      "sources": [
+        {
+          "label": "品牌官网",
+          "url": "https://www.umihome.com/apartment/umihome/325403"
+        },
+        {
+          "label": "26㎡月租房源",
+          "url": "https://www.ziroomapartment.com/houseType/getDetail/2c923abf95a3702b019670f57571276d.html"
+        },
+        {
+          "label": "35㎡月租房源",
+          "url": "https://www.ziroomapartment.com/houseType/getDetail/2c92c086979053b50197b43f01f03b0e.html"
+        }
+      ],
+      "feesNote": "平台展示租金不含服务费；水电、押金、租期和付款方式应以门店书面报价及合同为准。",
+      "priceSourceUrl": "https://www.ziroomapartment.com/houseType/getDetail/2c923abf95a3702b019670f57571276d.html",
+      "straightKm": 4.970888802877248,
+      "metrics": {
+        "walk": {
+          "min": 76,
+          "max": 94,
+          "km": 5.67,
+          "baseMinutes": 77.67,
+          "geometry": {
+            "coordinates": [
+              [
+                103.98012,
+                30.627256
+              ],
+              [
+                103.98017,
+                30.62728
+              ],
+              [
+                103.979213,
+                30.629425
+              ],
+              [
+                103.979186,
+                30.629485
+              ],
+              [
+                103.978192,
+                30.631779
+              ],
+              [
+                103.977486,
+                30.63404
+              ],
+              [
+                103.979749,
+                30.635061
+              ],
+              [
+                103.979886,
+                30.635124
+              ],
+              [
+                103.979861,
+                30.635206
+              ],
+              [
+                103.979188,
+                30.637334
+              ],
+              [
+                103.978633,
+                30.639121
+              ],
+              [
+                103.978604,
+                30.63921
+              ],
+              [
+                103.977932,
+                30.641306
+              ],
+              [
+                103.97776,
+                30.64184
+              ],
+              [
+                103.977614,
+                30.642297
+              ],
+              [
+                103.977585,
+                30.642388
+              ],
+              [
+                103.977316,
+                30.643241
+              ],
+              [
+                103.976648,
+                30.645324
+              ],
+              [
+                103.9761,
+                30.647056
+              ],
+              [
+                103.976003,
+                30.647411
+              ],
+              [
+                103.975903,
+                30.647385
+              ],
+              [
+                103.975851,
+                30.647661
+              ],
+              [
+                103.975841,
+                30.647995
+              ],
+              [
+                103.975727,
+                30.64899
+              ],
+              [
+                103.975643,
+                30.650425
+              ],
+              [
+                103.975586,
+                30.651214
+              ],
+              [
+                103.975539,
+                30.65186
+              ],
+              [
+                103.9755,
+                30.652729
+              ],
+              [
+                103.975476,
+                30.653332
+              ],
+              [
+                103.975332,
+                30.655316
+              ],
+              [
+                103.97526,
+                30.656441
+              ],
+              [
+                103.975194,
+                30.657514
+              ],
+              [
+                103.975157,
+                30.658057
+              ],
+              [
+                103.975118,
+                30.658913
+              ],
+              [
+                103.975029,
+                30.660429
+              ],
+              [
+                103.975014,
+                30.660699
+              ],
+              [
+                103.974915,
+                30.662512
+              ],
+              [
+                103.974911,
+                30.662572
+              ],
+              [
+                103.97485,
+                30.663573
+              ],
+              [
+                103.974783,
+                30.664666
+              ],
+              [
+                103.974773,
+                30.664776
+              ],
+              [
+                103.974561,
+                30.666566
+              ],
+              [
+                103.974272,
+                30.668472
+              ],
+              [
+                103.972461,
+                30.668459
+              ],
+              [
+                103.971119,
+                30.668449
+              ],
+              [
+                103.97105,
+                30.66938
+              ],
+              [
+                103.970994,
+                30.669497
+              ],
+              [
+                103.970911,
+                30.669597
+              ],
+              [
+                103.970781,
+                30.669687
+              ],
+              [
+                103.970632,
+                30.669735
+              ],
+              [
+                103.968844,
+                30.669731
+              ],
+              [
+                103.96754,
+                30.669729
+              ],
+              [
+                103.96747,
+                30.669718
+              ],
+              [
+                103.96744,
+                30.670259
+              ]
+            ],
+            "type": "LineString"
+          },
+          "geometryKind": "road_network",
+          "source": "Valhalla / FOSSGIS / OpenStreetMap",
+          "snapOffsetM": 51.4,
+          "evidence": "cached_road_network_estimate"
+        },
+        "bike": {
+          "min": 29,
+          "max": 38,
+          "km": 6.69,
+          "baseMinutes": 27.69,
+          "geometry": {
+            "coordinates": [
+              [
+                103.98012,
+                30.627256
+              ],
+              [
+                103.978495,
+                30.626475
+              ],
+              [
+                103.978395,
+                30.626433
+              ],
+              [
+                103.97762,
+                30.626102
+              ],
+              [
+                103.97729,
+                30.62595
+              ],
+              [
+                103.977055,
+                30.625842
+              ],
+              [
+                103.975656,
+                30.625199
+              ],
+              [
+                103.974888,
+                30.626135
+              ],
+              [
+                103.974112,
+                30.627126
+              ],
+              [
+                103.974045,
+                30.6272
+              ],
+              [
+                103.97371,
+                30.627087
+              ],
+              [
+                103.972084,
+                30.626769
+              ],
+              [
+                103.97188,
+                30.626717
+              ],
+              [
+                103.971719,
+                30.626747
+              ],
+              [
+                103.971363,
+                30.626895
+              ],
+              [
+                103.971177,
+                30.627001
+              ],
+              [
+                103.969975,
+                30.628924
+              ],
+              [
+                103.969508,
+                30.629764
+              ],
+              [
+                103.969319,
+                30.630075
+              ],
+              [
+                103.969207,
+                30.630259
+              ],
+              [
+                103.96914,
+                30.63036
+              ],
+              [
+                103.968841,
+                30.63083
+              ],
+              [
+                103.966782,
+                30.634256
+              ],
+              [
+                103.966639,
+                30.634475
+              ],
+              [
+                103.966604,
+                30.634529
+              ],
+              [
+                103.966501,
+                30.634673
+              ],
+              [
+                103.966443,
+                30.63477
+              ],
+              [
+                103.966222,
+                30.635139
+              ],
+              [
+                103.965599,
+                30.636178
+              ],
+              [
+                103.965571,
+                30.636225
+              ],
+              [
+                103.9653,
+                30.636675
+              ],
+              [
+                103.964978,
+                30.637209
+              ],
+              [
+                103.964849,
+                30.637423
+              ],
+              [
+                103.964682,
+                30.637763
+              ],
+              [
+                103.96464,
+                30.637848
+              ],
+              [
+                103.96442,
+                30.638392
+              ],
+              [
+                103.964206,
+                30.639043
+              ],
+              [
+                103.964005,
+                30.639719
+              ],
+              [
+                103.963945,
+                30.639933
+              ],
+              [
+                103.96393,
+                30.639984
+              ],
+              [
+                103.963874,
+                30.640152
+              ],
+              [
+                103.963843,
+                30.640255
+              ],
+              [
+                103.963716,
+                30.640678
+              ],
+              [
+                103.963646,
+                30.640909
+              ],
+              [
+                103.962834,
+                30.643601
+              ],
+              [
+                103.962704,
+                30.643998
+              ],
+              [
+                103.962609,
+                30.64428
+              ],
+              [
+                103.962484,
+                30.644714
+              ],
+              [
+                103.961842,
+                30.64694
+              ],
+              [
+                103.961482,
+                30.647992
+              ],
+              [
+                103.961235,
+                30.648764
+              ],
+              [
+                103.961229,
+                30.648798
+              ],
+              [
+                103.961186,
+                30.649042
+              ],
+              [
+                103.961165,
+                30.649205
+              ],
+              [
+                103.961125,
+                30.649589
+              ],
+              [
+                103.961094,
+                30.650054
+              ],
+              [
+                103.961113,
+                30.650413
+              ],
+              [
+                103.961118,
+                30.650836
+              ],
+              [
+                103.961155,
+                30.651216
+              ],
+              [
+                103.961164,
+                30.651621
+              ],
+              [
+                103.961157,
+                30.652179
+              ],
+              [
+                103.961135,
+                30.654227
+              ],
+              [
+                103.961095,
+                30.656413
+              ],
+              [
+                103.961074,
+                30.65757
+              ],
+              [
+                103.961061,
+                30.658907
+              ],
+              [
+                103.96105,
+                30.660078
+              ],
+              [
+                103.961021,
+                30.661774
+              ],
+              [
+                103.96102,
+                30.66251
+              ],
+              [
+                103.961017,
+                30.664173
+              ],
+              [
+                103.960977,
+                30.665679
+              ],
+              [
+                103.96097,
+                30.665821
+              ],
+              [
+                103.960965,
+                30.666158
+              ],
+              [
+                103.960954,
+                30.668377
+              ],
+              [
+                103.966231,
+                30.668414
+              ],
+              [
+                103.967571,
+                30.668424
+              ],
+              [
+                103.96747,
+                30.669718
+              ],
+              [
+                103.96744,
+                30.670259
+              ]
+            ],
+            "type": "LineString"
+          },
+          "geometryKind": "road_network",
+          "source": "Valhalla / FOSSGIS / OpenStreetMap",
+          "snapOffsetM": 51.4,
+          "evidence": "cached_road_network_estimate"
+        },
+        "metro": {
+          "min": 35,
+          "max": 50,
+          "lineLabel": "9号线2站至培风",
+          "stops": 2,
+          "line": 9,
+          "steps": [
+            {
+              "type": "walk",
+              "label": "公寓步行至武青南路站D2口",
+              "min": 7,
+              "max": 9,
+              "detail": "约0.42 km，路网参考；实际楼门与站口有差异",
+              "geometry": {
+                "coordinates": [
+                  [
+                    103.98012,
+                    30.627256
+                  ],
+                  [
+                    103.98017,
+                    30.62728
+                  ],
+                  [
+                    103.981956,
+                    30.628094
+                  ],
+                  [
+                    103.982525,
+                    30.62616
+                  ]
+                ],
+                "type": "LineString"
+              }
+            },
+            {
+              "type": "wait",
+              "label": "进出站与候车预留",
+              "min": 7,
+              "max": 12,
+              "detail": "规划预留，非实时等车时间"
+            },
+            {
+              "type": "train",
+              "label": "9号线 · 2站到培风",
+              "min": 4,
+              "max": 5,
+              "detail": "车内时间参考；地图为站间示意",
+              "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                  [
+                    103.9828295,
+                    30.6257678
+                  ],
+                  [
+                    103.9759039,
+                    30.6486804
+                  ],
+                  [
+                    103.9749416,
+                    30.6639016
+                  ]
+                ]
+              }
+            },
+            {
+              "type": "walk",
+              "label": "培风站E口步行到东门",
+              "min": 17,
+              "max": 21,
+              "detail": "约1.18 km，仍需核对校门开放",
+              "geometry": {
+                "coordinates": [
+                  [
+                    103.973755,
+                    30.664655
+                  ],
+                  [
+                    103.971341,
+                    30.66463
+                  ],
+                  [
+                    103.971332,
+                    30.664734
+                  ],
+                  [
+                    103.971317,
+                    30.664997
+                  ],
+                  [
+                    103.971229,
+                    30.666546
+                  ],
+                  [
+                    103.971119,
+                    30.668449
+                  ],
+                  [
+                    103.97105,
+                    30.66938
+                  ],
+                  [
+                    103.970994,
+                    30.669497
+                  ],
+                  [
+                    103.970911,
+                    30.669597
+                  ],
+                  [
+                    103.970781,
+                    30.669687
+                  ],
+                  [
+                    103.970632,
+                    30.669735
+                  ],
+                  [
+                    103.968844,
+                    30.669731
+                  ],
+                  [
+                    103.96754,
+                    30.669729
+                  ],
+                  [
+                    103.96747,
+                    30.669718
+                  ],
+                  [
+                    103.96744,
+                    30.670259
+                  ]
+                ],
+                "type": "LineString"
+              }
+            }
+          ],
+          "notRecommended": false,
+          "evidence": "street_route_plus_station_wait_and_train_estimates",
+          "km": 1.606
+        }
+      },
+      "category": "commercial",
+      "scope": "core",
+      "phone": "4009987700",
+      "phoneNote": "品牌官网热线，并非已确认门店直线",
+      "openedYear": 2019,
+      "openedLabel": "2019年开业（品牌官网）",
+      "openedSource": "https://www.umihome.com/apartment/umihome/325403",
+      "classificationNote": "按公开市场化月租房源筛选，未发现该店明确保租资格要求；是否有个别纳保房号需向门店确认。"
+    },
+    {
+      "id": "ziroom_chengdu_west_lite",
+      "name": "成都西站自如寓 Lite",
+      "shortName": "自如寓·成都西站 Lite",
+      "mapName": "西站自如 Lite",
+      "brand": "自如寓",
+      "address": "成都市青羊区中鹏西路12号",
+      "areaName": "中鹏西路",
+      "summary": "近校新增商业长租；可按房型查看具体房号和入住日期。",
+      "gcj": {
+        "lng": 103.98207073013216,
+        "lat": 30.669814666595524
+      },
+      "wgs": {
+        "lng": 103.97982888497373,
+        "lat": 30.67244739514538
+      },
+      "priceFrom": 1299,
+      "priceLabel": "官方或合作房型展示月租",
+      "areaLabel": "26–40㎡",
+      "priceSourceUrl": "https://www.ziroomapartment.com/houseType/getDetail/2c922fc595a36e62019614bfe9e44762.html",
+      "rooms": [
+        {
+          "title": "桃夭",
+          "area": "26–28㎡",
+          "rentMin": 1366,
+          "rentMax": 1399,
+          "status": "可预订；官网当前最早入住2027-01-01",
+          "source": "https://www.ziroomapartment.com/houseType/getDetail/2c923abf95a3702b019614c04c8242e3.html",
+          "bookingUrl": "https://www.ziroomapartment.com/houseType/getDetail/2c923abf95a3702b019614c04c8242e3.html",
+          "bookingLabel": "打开房型 · 预约租住",
+          "bookingNote": "进入对应租赁页面预约看房或联系管家。以具体入住日期、房号和最终合同报价为准。",
+          "photos": [
+            {
+              "url": "https://rent-cdn.ziroom.com/007qp/e12dd527f356495b9ed4c0979c66c3da.jpg",
+              "localUrl": "images/ziroom_chengdu_west_lite_0_0_preview.jpg",
+              "caption": "桃夭房型页：卧室",
+              "sourceUrl": "https://www.ziroomapartment.com/houseType/getDetail/2c923abf95a3702b019614c04c8242e3.html"
+            },
+            {
+              "url": "https://rent-cdn.ziroom.com/007qp/29567781021646ee8fd7deb86c3a070a.jpg",
+              "localUrl": "images/ziroom_chengdu_west_lite_0_1_preview.jpg",
+              "caption": "桃夭房型页：卧室",
+              "sourceUrl": "https://www.ziroomapartment.com/houseType/getDetail/2c923abf95a3702b019614c04c8242e3.html"
+            }
+          ],
+          "priceIsFrom": false,
+          "photoNote": "图片与该房型及报价来自同一来源；属于房型参考图，不保证为当前空置房号实拍。"
+        },
+        {
+          "title": "星海",
+          "area": "30㎡",
+          "rentMin": 1299,
+          "rentMax": 1566,
+          "status": "官网列有可签约与可预订房间",
+          "source": "https://www.ziroomapartment.com/houseType/getDetail/2c922fc595a36e62019614bfe9e44762.html",
+          "bookingUrl": "https://www.ziroomapartment.com/houseType/getDetail/2c922fc595a36e62019614bfe9e44762.html",
+          "bookingLabel": "打开房型 · 预约租住",
+          "bookingNote": "进入对应租赁页面预约看房或联系管家。以具体入住日期、房号和最终合同报价为准。",
+          "photos": [
+            {
+              "url": "https://rent-cdn.ziroom.com/007qp/61327ced991547bcbacd56516677d7da.jpg",
+              "localUrl": "images/ziroom_chengdu_west_lite_1_0_preview.jpg",
+              "caption": "星海房型页：卧室",
+              "sourceUrl": "https://www.ziroomapartment.com/houseType/getDetail/2c922fc595a36e62019614bfe9e44762.html"
+            },
+            {
+              "url": "https://rent-cdn.ziroom.com/007qp/70cb7a7344ef48fb8be27c39edf95e69.jpg",
+              "localUrl": "images/ziroom_chengdu_west_lite_1_1_preview.jpg",
+              "caption": "星海房型页：卧室",
+              "sourceUrl": "https://www.ziroomapartment.com/houseType/getDetail/2c922fc595a36e62019614bfe9e44762.html"
+            }
+          ],
+          "priceIsFrom": false,
+          "photoNote": "图片与该房型及报价来自同一来源；属于房型参考图，不保证为当前空置房号实拍。"
+        },
+        {
+          "title": "小院",
+          "area": "40㎡",
+          "rentMin": 1666,
+          "rentMax": 1666,
+          "status": "可预订；官网当前最早入住2026-12-29",
+          "source": "https://www.ziroomapartment.com/houseType/getDetail/2c922fc595a36e62019614c0a6384769.html",
+          "bookingUrl": "https://www.ziroomapartment.com/houseType/getDetail/2c922fc595a36e62019614c0a6384769.html",
+          "bookingLabel": "打开房型 · 预约租住",
+          "bookingNote": "进入对应租赁页面预约看房或联系管家。以具体入住日期、房号和最终合同报价为准。",
+          "photos": [
+            {
+              "url": "https://rent-cdn.ziroom.com/007qp/fc1040c1e76248ef8096ffcd9bbaf82c.jpg",
+              "localUrl": "images/ziroom_chengdu_west_lite_2_0_preview.jpg",
+              "caption": "小院房型页：卧室",
+              "sourceUrl": "https://www.ziroomapartment.com/houseType/getDetail/2c922fc595a36e62019614c0a6384769.html"
+            },
+            {
+              "url": "https://rent-cdn.ziroom.com/007qp/93132b63e3794f7e8595500f2a1318fc.jpg",
+              "localUrl": "images/ziroom_chengdu_west_lite_2_1_preview.jpg",
+              "caption": "小院房型页：卧室",
+              "sourceUrl": "https://www.ziroomapartment.com/houseType/getDetail/2c922fc595a36e62019614c0a6384769.html"
+            }
+          ],
+          "priceIsFrom": false,
+          "photoNote": "图片与该房型及报价来自同一来源；属于房型参考图，不保证为当前空置房号实拍。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "自如官方桃夭房型页",
+          "url": "https://www.ziroomapartment.com/houseType/getDetail/2c923abf95a3702b019614c04c8242e3.html"
+        },
+        {
+          "label": "自如官方星海房型页",
+          "url": "https://www.ziroomapartment.com/houseType/getDetail/2c922fc595a36e62019614bfe9e44762.html"
+        },
+        {
+          "label": "自如官方小院房型页",
+          "url": "https://www.ziroomapartment.com/houseType/getDetail/2c922fc595a36e62019614c0a6384769.html"
+        },
+        {
+          "label": "贝壳自如寓独栋公寓品牌目录（仅用于业态佐证）",
+          "url": "https://m.lianjia.com/chuzu/cd/brand/200402002001/apartment/"
+        }
+      ],
+      "amenities": [
+        {
+          "label": "配套",
+          "value": "公共厨房、免费健身、休闲公区、电梯、独立卫生间（整租1居1卫）"
+        },
+        {
+          "label": "房内",
+          "value": "星海房型设备表列洗衣机；桃夭/小院是否房内洗衣机需要咨询。"
+        }
+      ],
+      "phone": null,
+      "category": "commercial",
+      "scope": "core",
+      "openedYear": null,
+      "openedLabel": "未找到可靠的开业或翻新年份；不能标为新开业。",
+      "openedSource": null,
+      "classificationNote": "已确认公开常规商业长租挂牌；是否被行政认定纳保未取得权威排除证明，不应展示已确认非保租标签。",
+      "feesNote": "展示基础月租；服务费、水电、押金、短租加价和当日空房以运营方最终报价为准。",
+      "pointNote": "官网 / 合作房源地图点已转换坐标系，具体楼门未经实测。",
+      "straightKm": 1.2286419960196462,
+      "metrics": {
+        "walk": {
+          "min": 20,
+          "max": 26,
+          "km": 1.428,
+          "geometry": {
+            "coordinates": [
+              [
+                103.98016,
+                30.672275
+              ],
+              [
+                103.979834,
+                30.671811
+              ],
+              [
+                103.979798,
+                30.67176
+              ],
+              [
+                103.979667,
+                30.671804
+              ],
+              [
+                103.97959,
+                30.67181
+              ],
+              [
+                103.979439,
+                30.671799
+              ],
+              [
+                103.979184,
+                30.671781
+              ],
+              [
+                103.979024,
+                30.671769
+              ],
+              [
+                103.978845,
+                30.671766
+              ],
+              [
+                103.978704,
+                30.671759
+              ],
+              [
+                103.978376,
+                30.671759
+              ],
+              [
+                103.977915,
+                30.671759
+              ],
+              [
+                103.977567,
+                30.671759
+              ],
+              [
+                103.977599,
+                30.671492
+              ],
+              [
+                103.977273,
+                30.67149
+              ],
+              [
+                103.974837,
+                30.67147
+              ],
+              [
+                103.974021,
+                30.671464
+              ],
+              [
+                103.973862,
+                30.671463
+              ],
+              [
+                103.973434,
+                30.671457
+              ],
+              [
+                103.973067,
+                30.671453
+              ],
+              [
+                103.971873,
+                30.671433
+              ],
+              [
+                103.971644,
+                30.671427
+              ],
+              [
+                103.971466,
+                30.671422
+              ],
+              [
+                103.970325,
+                30.671487
+              ],
+              [
+                103.967444,
+                30.671464
+              ],
+              [
+                103.96734,
+                30.671464
+              ],
+              [
+                103.967399,
+                30.670964
+              ],
+              [
+                103.967416,
+                30.670681
+              ],
+              [
+                103.96744,
+                30.670259
+              ]
+            ],
+            "type": "LineString"
+          },
+          "geometryKind": "road_network",
+          "snapOffsetM": 51.4
+        },
+        "bike": {
+          "min": 13,
+          "max": 18,
+          "km": 2.476,
+          "geometry": {
+            "coordinates": [
+              [
+                103.979667,
+                30.671804
+              ],
+              [
+                103.979798,
+                30.67176
+              ],
+              [
+                103.979792,
+                30.671753
+              ],
+              [
+                103.97971,
+                30.671564
+              ],
+              [
+                103.979676,
+                30.67147
+              ],
+              [
+                103.979678,
+                30.671374
+              ],
+              [
+                103.979731,
+                30.671293
+              ],
+              [
+                103.979807,
+                30.671259
+              ],
+              [
+                103.981107,
+                30.670997
+              ],
+              [
+                103.981429,
+                30.670932
+              ],
+              [
+                103.981934,
+                30.670887
+              ],
+              [
+                103.982517,
+                30.670804
+              ],
+              [
+                103.982816,
+                30.670767
+              ],
+              [
+                103.98297,
+                30.670753
+              ],
+              [
+                103.983125,
+                30.670739
+              ],
+              [
+                103.983437,
+                30.670724
+              ],
+              [
+                103.984871,
+                30.670655
+              ],
+              [
+                103.984939,
+                30.670628
+              ],
+              [
+                103.984991,
+                30.670606
+              ],
+              [
+                103.985089,
+                30.670892
+              ],
+              [
+                103.984995,
+                30.670882
+              ],
+              [
+                103.984941,
+                30.670876
+              ],
+              [
+                103.983089,
+                30.670975
+              ],
+              [
+                103.982566,
+                30.67103
+              ],
+              [
+                103.982249,
+                30.671066
+              ],
+              [
+                103.981974,
+                30.671107
+              ],
+              [
+                103.981844,
+                30.67113
+              ],
+              [
+                103.981525,
+                30.671189
+              ],
+              [
+                103.9799,
+                30.671533
+              ],
+              [
+                103.979516,
+                30.671611
+              ],
+              [
+                103.979198,
+                30.671653
+              ],
+              [
+                103.978569,
+                30.671651
+              ],
+              [
+                103.9781,
+                30.671679
+              ],
+              [
+                103.97145,
+                30.671629
+              ],
+              [
+                103.970329,
+                30.671638
+              ],
+              [
+                103.967431,
+                30.671612
+              ],
+              [
+                103.967325,
+                30.671614
+              ],
+              [
+                103.96734,
+                30.671464
+              ],
+              [
+                103.967399,
+                30.670964
+              ],
+              [
+                103.967416,
+                30.670681
+              ],
+              [
+                103.96744,
+                30.670259
+              ]
+            ],
+            "type": "LineString"
+          },
+          "geometryKind": "road_network",
+          "snapOffsetM": 87.60000000000001
+        },
+        "metro": {
+          "notRecommended": true,
+          "lineLabel": "同片区，直接步行优先",
+          "min": null,
+          "max": null
+        }
+      }
+    },
+    {
+      "id": "strongberry_qingyang",
+      "name": "金地草莓社区·青羊店",
+      "shortName": "草莓社区·青羊",
+      "mapName": "草莓社区青羊",
+      "brand": "金地草莓社区",
+      "address": "成都市青羊区光华西三路82号（金地·自在湾）",
+      "areaName": "光华西三路",
+      "summary": "金地品牌长租；官网房型展示价格及预约入口，面积需向门店确认。",
+      "gcj": {
+        "lng": 103.9549912608734,
+        "lat": 30.671863053211524
+      },
+      "wgs": {
+        "lng": 103.95283580520535,
+        "lat": 30.67456561444137
+      },
+      "priceFrom": 1304,
+      "priceLabel": "官方或合作房型展示月租",
+      "areaLabel": "面积待确认",
+      "priceSourceUrl": "https://www.strongberry.cn/mobile/find_room_view.aspx?code=76",
+      "rooms": [
+        {
+          "title": "晨曦视野房",
+          "area": "面积待门店确认",
+          "rentMin": 1304,
+          "rentMax": null,
+          "status": "官网检索时显示2间可租；须确认入住日",
+          "source": "https://www.strongberry.cn/find_room_view.aspx?code=76",
+          "bookingUrl": "https://www.strongberry.cn/mobile/find_room_view.aspx?code=76",
+          "bookingLabel": "手机官网 · 房型与预约热线",
+          "bookingNote": "官网预约入口建议在手机打开；如跳回首页，可直接拨打下方门店电话预约。",
+          "photos": [
+            {
+              "url": "https://cdn.strongberry.cn/2020-11-19/5fb5f3abe8405.jpg",
+              "localUrl": "images/strongberry_qingyang_0_0_preview.jpg",
+              "caption": "晨曦视野房官方房型图",
+              "sourceUrl": "https://www.strongberry.cn/mobile/find_room_view.aspx?code=76"
+            },
+            {
+              "url": "https://cdn.strongberry.cn/2020-11-19/5fb5f3b1a4a76.jpg",
+              "localUrl": "images/strongberry_qingyang_0_1_preview.jpg",
+              "caption": "晨曦视野房官方房型图",
+              "sourceUrl": "https://www.strongberry.cn/mobile/find_room_view.aspx?code=76"
+            }
+          ],
+          "priceIsFrom": true,
+          "photoNote": "图片与该房型及报价来自同一来源；属于房型参考图，不保证为当前空置房号实拍。"
+        },
+        {
+          "title": "臻藏暖居房",
+          "area": "面积待门店确认",
+          "rentMin": 1665,
+          "rentMax": null,
+          "status": "官网检索时显示1间可租；须确认入住日",
+          "source": "https://www.strongberry.cn/find_room_view.aspx?code=76",
+          "bookingUrl": "https://www.strongberry.cn/mobile/find_room_view.aspx?code=76",
+          "bookingLabel": "手机官网 · 房型与预约热线",
+          "bookingNote": "官网预约入口建议在手机打开；如跳回首页，可直接拨打下方门店电话预约。",
+          "photos": [
+            {
+              "url": "https://cdn.strongberry.cn/2022-03-27/6240276ab8cd7.jpg",
+              "localUrl": "images/strongberry_qingyang_1_0_preview.jpg",
+              "caption": "臻藏暖居房官方房型图",
+              "sourceUrl": "https://www.strongberry.cn/mobile/find_room_view.aspx?code=76"
+            },
+            {
+              "url": "https://cdn.strongberry.cn/2022-03-27/6240278982532.jpg",
+              "localUrl": "images/strongberry_qingyang_1_1_preview.jpg",
+              "caption": "臻藏暖居房官方房型图",
+              "sourceUrl": "https://www.strongberry.cn/mobile/find_room_view.aspx?code=76"
+            }
+          ],
+          "priceIsFrom": true,
+          "photoNote": "图片与该房型及报价来自同一来源；属于房型参考图，不保证为当前空置房号实拍。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "青羊店官网 · 手机直达",
+          "url": "https://www.strongberry.cn/mobile/find_room_view.aspx?code=76"
+        },
+        {
+          "label": "官方租房目录",
+          "url": "https://www.strongberry.cn/find_room.aspx"
+        },
+        {
+          "label": "金地草莓官方品牌说明",
+          "url": "https://www.strongberry.cn/brand.aspx"
+        },
+        {
+          "label": "ICCRA行业报道：青羊青年系公寓已运营（2021年）",
+          "url": "https://www.sohu.com/a/484360709_120254018"
+        }
+      ],
+      "amenities": [
+        {
+          "label": "配套",
+          "value": "空调、WIFI、电梯、智能门锁、监控、冰箱、休闲区、健身房"
+        },
+        {
+          "label": "房内",
+          "value": "官网总设施列表不能保证每房号完全一致；同一金地自在湾综合体内也有其他独立酒店商家，此记录仅指官方长租公寓运营房源。"
+        }
+      ],
+      "phone": "18582488374",
+      "category": "commercial",
+      "scope": "core",
+      "openedYear": null,
+      "openedLabel": "2021年已有运营报道；准确开业/翻新年份未核实，不标为新开业。",
+      "openedSource": null,
+      "classificationNote": "公开市场化租赁挂牌已确认；是否被行政纳保未取得权威排除证明。",
+      "feesNote": "展示基础月租；服务费、水电、押金、短租加价和当日空房以运营方最终报价为准。",
+      "pointNote": "官网 / 合作房源地图点已转换坐标系，具体楼门未经实测。",
+      "straightKm": 1.4659472561585383,
+      "metrics": {
+        "walk": {
+          "min": 26,
+          "max": 32,
+          "km": 1.858,
+          "geometry": {
+            "coordinates": [
+              [
+                103.952838,
+                30.674411
+              ],
+              [
+                103.953837,
+                30.674424
+              ],
+              [
+                103.956015,
+                30.674431
+              ],
+              [
+                103.956008,
+                30.672013
+              ],
+              [
+                103.956011,
+                30.671553
+              ],
+              [
+                103.956071,
+                30.671377
+              ],
+              [
+                103.956209,
+                30.671378
+              ],
+              [
+                103.960788,
+                30.67142
+              ],
+              [
+                103.960935,
+                30.671417
+              ],
+              [
+                103.96734,
+                30.671464
+              ],
+              [
+                103.967399,
+                30.670964
+              ],
+              [
+                103.967416,
+                30.670681
+              ],
+              [
+                103.96744,
+                30.670259
+              ]
+            ],
+            "type": "LineString"
+          },
+          "geometryKind": "road_network",
+          "snapOffsetM": 31.6
+        },
+        "bike": {
+          "min": 10,
+          "max": 15,
+          "km": 1.859,
+          "geometry": {
+            "coordinates": [
+              [
+                103.952838,
+                30.674411
+              ],
+              [
+                103.953837,
+                30.674424
+              ],
+              [
+                103.956015,
+                30.674431
+              ],
+              [
+                103.956175,
+                30.674461
+              ],
+              [
+                103.95854,
+                30.674476
+              ],
+              [
+                103.961197,
+                30.674493
+              ],
+              [
+                103.96136,
+                30.674493
+              ],
+              [
+                103.96421,
+                30.674511
+              ],
+              [
+                103.967255,
+                30.67453
+              ],
+              [
+                103.967273,
+                30.672587
+              ],
+              [
+                103.967307,
+                30.672011
+              ],
+              [
+                103.967325,
+                30.671614
+              ],
+              [
+                103.96734,
+                30.671464
+              ],
+              [
+                103.967399,
+                30.670964
+              ],
+              [
+                103.967416,
+                30.670681
+              ],
+              [
+                103.96744,
+                30.670259
+              ]
+            ],
+            "type": "LineString"
+          },
+          "geometryKind": "road_network",
+          "snapOffsetM": 31.6
+        },
+        "metro": {
+          "notRecommended": true,
+          "lineLabel": "同片区，直接步行优先",
+          "min": null,
+          "max": null
+        }
+      },
+      "bookingNote": "官网预约入口建议在手机打开；如跳回首页，可直接拨打下方门店电话预约。"
+    },
+    {
+      "id": "guanyu_wuhou_newtown",
+      "name": "龙湖冠寓成都武侯新城店",
+      "shortName": "冠寓·武侯新城",
+      "mapName": "武侯新城冠寓",
+      "brand": "龙湖冠寓",
+      "address": "四川省武侯区来凤五路166号13栋1单元2-12层",
+      "areaName": "武青南路",
+      "summary": "不同于武侯欢肆店；9号线2站到培风，需计入两端接驳。",
+      "gcj": {
+        "lng": 103.977564,
+        "lat": 30.618784
+      },
+      "wgs": {
+        "lng": 103.97534006019194,
+        "lat": 30.62145129840257
+      },
+      "priceFrom": 1232,
+      "priceLabel": "官方或合作房型展示月租",
+      "areaLabel": "31–56㎡",
+      "priceSourceUrl": "https://www.iguanyu.com/cd/guanyudetail/235/410",
+      "rooms": [
+        {
+          "title": "精选阳光单间C",
+          "area": "31–34㎡",
+          "rentMin": 1232,
+          "rentMax": 2212,
+          "status": "官网展示月租，实际空房需咨询",
+          "source": "https://www.iguanyu.com/cd/guanyudetail/235/410",
+          "bookingUrl": "https://www.iguanyu.com/cd/guanyudetail/235/410",
+          "bookingLabel": "品牌官网 · 选房型预约",
+          "bookingNote": "进入官方门店页选择此房型，预约看房或咨询；提交预约可能需要手机号登录。",
+          "photos": [
+            {
+              "url": "https://goyoo-assets.longfor.com/prod/common/Xs0p5TyFMdCZyL3-MKTxvA.jpg",
+              "localUrl": "images/guanyu_wuhou_newtown_0_0_preview.jpg",
+              "caption": "精选阳光单间C · 品牌房型图",
+              "sourceUrl": "https://www.iguanyu.com/cd/guanyudetail/235/410"
+            }
+          ],
+          "priceIsFrom": false,
+          "photoNote": "此价格对应的官方图片为厨区、冰箱与洗衣机视角；不是完整卧室实拍。其他房型请分别切换查看。"
+        },
+        {
+          "title": "雅致阳光单间C",
+          "area": "31–37㎡",
+          "rentMin": 1610,
+          "rentMax": 2312,
+          "status": "官网展示月租，实际空房需咨询",
+          "source": "https://www.iguanyu.com/cd/guanyudetail/235/410",
+          "bookingUrl": "https://www.iguanyu.com/cd/guanyudetail/235/410",
+          "bookingLabel": "品牌官网 · 选房型预约",
+          "bookingNote": "进入官方门店页选择此房型，预约看房或咨询；提交预约可能需要手机号登录。",
+          "photos": [
+            {
+              "url": "https://goyoo-assets.longfor.com/prod/null/hU1ynAETcRA.jpg",
+              "localUrl": "images/guanyu_wuhou_newtown_1_0_preview.jpg",
+              "caption": "雅致阳光单间C · 品牌房型图",
+              "sourceUrl": "https://www.iguanyu.com/cd/guanyudetail/235/410"
+            }
+          ],
+          "priceIsFrom": false,
+          "photoNote": "图片与该房型及报价来自同一来源；属于房型参考图，不保证为当前空置房号实拍。"
+        },
+        {
+          "title": "精选阳光单间D",
+          "area": "34–40㎡",
+          "rentMin": 1676,
+          "rentMax": 2374,
+          "status": "官网展示月租，实际空房需咨询",
+          "source": "https://www.iguanyu.com/cd/guanyudetail/235/410",
+          "bookingUrl": "https://www.iguanyu.com/cd/guanyudetail/235/410",
+          "bookingLabel": "品牌官网 · 选房型预约",
+          "bookingNote": "进入官方门店页选择此房型，预约看房或咨询；提交预约可能需要手机号登录。",
+          "photos": [
+            {
+              "url": "https://goyoo-assets.longfor.com/prod/common/zxLsAOZGcJxXeZZ8-sKVZQ.jpg",
+              "localUrl": "images/guanyu_wuhou_newtown_2_0_preview.jpg",
+              "caption": "精选阳光单间D · 品牌房型图",
+              "sourceUrl": "https://www.iguanyu.com/cd/guanyudetail/235/410"
+            }
+          ],
+          "priceIsFrom": false,
+          "photoNote": "图片与该房型及报价来自同一来源；属于房型参考图，不保证为当前空置房号实拍。"
+        },
+        {
+          "title": "雅致阳光单间D",
+          "area": "39–42㎡",
+          "rentMin": null,
+          "rentMax": null,
+          "status": "官网显示满租",
+          "source": "https://www.iguanyu.com/cd/guanyudetail/235/410",
+          "bookingUrl": "https://www.iguanyu.com/cd/guanyudetail/235/410",
+          "bookingLabel": "品牌官网 · 选房型预约",
+          "bookingNote": "进入官方门店页选择此房型，预约看房或咨询；提交预约可能需要手机号登录。",
+          "photos": [
+            {
+              "url": "https://goyoo-assets.longfor.com/prod/common/6mxduQnnShiDnqkPLyGa3g.jpg",
+              "localUrl": "images/guanyu_wuhou_newtown_3_0_preview.jpg",
+              "caption": "雅致阳光单间D · 品牌房型图",
+              "sourceUrl": "https://www.iguanyu.com/cd/guanyudetail/235/410"
+            }
+          ],
+          "priceIsFrom": false,
+          "photoNote": "图片与该房型及报价来自同一来源；属于房型参考图，不保证为当前空置房号实拍。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "官网房型、月租、坐标",
+          "url": "https://www.iguanyu.com/cd/guanyudetail/235/410"
+        }
+      ],
+      "amenities": [
+        {
+          "label": "配套",
+          "value": "独栋管理、独立卫浴干湿分离、家具家电、公共厨房、健身房、书吧、影音区"
+        },
+        {
+          "label": "房内",
+          "value": "设备以对应房型和签约房号确认为准。"
+        }
+      ],
+      "phone": "18444999067",
+      "category": "commercial",
+      "scope": "core",
+      "openedYear": null,
+      "openedLabel": "2019年12月上市，初次开业及翻新年月待核实",
+      "openedSource": null,
+      "classificationNote": "按公开市场化月租房源筛选，未发现该店明确保租资格要求；是否有个别纳保房号需向门店确认。",
+      "feesNote": "展示基础月租；服务费、水电、押金、短租加价和当日空房以运营方最终报价为准。",
+      "pointNote": "官网 / 合作房源地图点已转换坐标系，具体楼门未经实测。",
+      "straightKm": 5.481025944235127,
+      "metrics": {
+        "walk": {
+          "min": 85,
+          "max": 104,
+          "km": 6.301,
+          "geometry": {
+            "coordinates": [
+              [
+                103.974779,
+                30.621202
+              ],
+              [
+                103.974579,
+                30.621535
+              ],
+              [
+                103.974109,
+                30.622304
+              ],
+              [
+                103.973692,
+                30.622985
+              ],
+              [
+                103.973461,
+                30.623203
+              ],
+              [
+                103.973012,
+                30.623963
+              ],
+              [
+                103.972932,
+                30.624099
+              ],
+              [
+                103.972732,
+                30.624344
+              ],
+              [
+                103.972481,
+                30.624771
+              ],
+              [
+                103.97238,
+                30.624941
+              ],
+              [
+                103.972259,
+                30.625146
+              ],
+              [
+                103.971767,
+                30.62598
+              ],
+              [
+                103.971598,
+                30.626286
+              ],
+              [
+                103.971491,
+                30.626482
+              ],
+              [
+                103.971419,
+                30.626589
+              ],
+              [
+                103.971177,
+                30.627001
+              ],
+              [
+                103.969975,
+                30.628924
+              ],
+              [
+                103.969508,
+                30.629764
+              ],
+              [
+                103.969319,
+                30.630075
+              ],
+              [
+                103.969207,
+                30.630259
+              ],
+              [
+                103.96914,
+                30.63036
+              ],
+              [
+                103.968841,
+                30.63083
+              ],
+              [
+                103.966782,
+                30.634256
+              ],
+              [
+                103.966639,
+                30.634475
+              ],
+              [
+                103.966604,
+                30.634529
+              ],
+              [
+                103.966501,
+                30.634673
+              ],
+              [
+                103.966443,
+                30.63477
+              ],
+              [
+                103.966222,
+                30.635139
+              ],
+              [
+                103.965599,
+                30.636178
+              ],
+              [
+                103.965571,
+                30.636225
+              ],
+              [
+                103.9653,
+                30.636675
+              ],
+              [
+                103.964978,
+                30.637209
+              ],
+              [
+                103.964849,
+                30.637423
+              ],
+              [
+                103.964682,
+                30.637763
+              ],
+              [
+                103.96464,
+                30.637848
+              ],
+              [
+                103.96442,
+                30.638392
+              ],
+              [
+                103.964206,
+                30.639043
+              ],
+              [
+                103.964005,
+                30.639719
+              ],
+              [
+                103.963945,
+                30.639933
+              ],
+              [
+                103.96393,
+                30.639984
+              ],
+              [
+                103.963874,
+                30.640152
+              ],
+              [
+                103.963843,
+                30.640255
+              ],
+              [
+                103.963716,
+                30.640678
+              ],
+              [
+                103.963646,
+                30.640909
+              ],
+              [
+                103.962834,
+                30.643601
+              ],
+              [
+                103.962704,
+                30.643998
+              ],
+              [
+                103.962609,
+                30.64428
+              ],
+              [
+                103.962484,
+                30.644714
+              ],
+              [
+                103.961842,
+                30.64694
+              ],
+              [
+                103.961482,
+                30.647992
+              ],
+              [
+                103.961235,
+                30.648764
+              ],
+              [
+                103.961229,
+                30.648798
+              ],
+              [
+                103.961186,
+                30.649042
+              ],
+              [
+                103.961165,
+                30.649205
+              ],
+              [
+                103.961125,
+                30.649589
+              ],
+              [
+                103.961094,
+                30.650054
+              ],
+              [
+                103.961113,
+                30.650413
+              ],
+              [
+                103.961118,
+                30.650836
+              ],
+              [
+                103.961155,
+                30.651216
+              ],
+              [
+                103.961164,
+                30.651621
+              ],
+              [
+                103.961157,
+                30.652179
+              ],
+              [
+                103.961135,
+                30.654227
+              ],
+              [
+                103.961095,
+                30.656413
+              ],
+              [
+                103.961074,
+                30.65757
+              ],
+              [
+                103.961061,
+                30.658907
+              ],
+              [
+                103.96105,
+                30.660078
+              ],
+              [
+                103.961021,
+                30.661774
+              ],
+              [
+                103.96102,
+                30.66251
+              ],
+              [
+                103.962729,
+                30.662501
+              ],
+              [
+                103.964229,
+                30.662503
+              ],
+              [
+                103.964248,
+                30.664596
+              ],
+              [
+                103.964237,
+                30.664718
+              ],
+              [
+                103.963948,
+                30.66471
+              ],
+              [
+                103.963713,
+                30.664728
+              ],
+              [
+                103.963718,
+                30.664865
+              ],
+              [
+                103.964886,
+                30.666521
+              ],
+              [
+                103.965669,
+                30.667631
+              ],
+              [
+                103.965805,
+                30.667824
+              ],
+              [
+                103.966231,
+                30.668414
+              ],
+              [
+                103.967571,
+                30.668424
+              ],
+              [
+                103.96747,
+                30.669718
+              ],
+              [
+                103.96744,
+                30.670259
+              ]
+            ],
+            "type": "LineString"
+          },
+          "geometryKind": "road_network",
+          "snapOffsetM": 74.8
+        },
+        "bike": {
+          "min": 29,
+          "max": 37,
+          "km": 6.378,
+          "geometry": {
+            "coordinates": [
+              [
+                103.974779,
+                30.621202
+              ],
+              [
+                103.974579,
+                30.621535
+              ],
+              [
+                103.974109,
+                30.622304
+              ],
+              [
+                103.973692,
+                30.622985
+              ],
+              [
+                103.973461,
+                30.623203
+              ],
+              [
+                103.973012,
+                30.623963
+              ],
+              [
+                103.972932,
+                30.624099
+              ],
+              [
+                103.972732,
+                30.624344
+              ],
+              [
+                103.972481,
+                30.624771
+              ],
+              [
+                103.97238,
+                30.624941
+              ],
+              [
+                103.972259,
+                30.625146
+              ],
+              [
+                103.971767,
+                30.62598
+              ],
+              [
+                103.971598,
+                30.626286
+              ],
+              [
+                103.971491,
+                30.626482
+              ],
+              [
+                103.971419,
+                30.626589
+              ],
+              [
+                103.971177,
+                30.627001
+              ],
+              [
+                103.969975,
+                30.628924
+              ],
+              [
+                103.969508,
+                30.629764
+              ],
+              [
+                103.969319,
+                30.630075
+              ],
+              [
+                103.969207,
+                30.630259
+              ],
+              [
+                103.96914,
+                30.63036
+              ],
+              [
+                103.968841,
+                30.63083
+              ],
+              [
+                103.966782,
+                30.634256
+              ],
+              [
+                103.966639,
+                30.634475
+              ],
+              [
+                103.966604,
+                30.634529
+              ],
+              [
+                103.966501,
+                30.634673
+              ],
+              [
+                103.966443,
+                30.63477
+              ],
+              [
+                103.966222,
+                30.635139
+              ],
+              [
+                103.965599,
+                30.636178
+              ],
+              [
+                103.965571,
+                30.636225
+              ],
+              [
+                103.9653,
+                30.636675
+              ],
+              [
+                103.964978,
+                30.637209
+              ],
+              [
+                103.964849,
+                30.637423
+              ],
+              [
+                103.964682,
+                30.637763
+              ],
+              [
+                103.96464,
+                30.637848
+              ],
+              [
+                103.96442,
+                30.638392
+              ],
+              [
+                103.964206,
+                30.639043
+              ],
+              [
+                103.964005,
+                30.639719
+              ],
+              [
+                103.963945,
+                30.639933
+              ],
+              [
+                103.96393,
+                30.639984
+              ],
+              [
+                103.963874,
+                30.640152
+              ],
+              [
+                103.963843,
+                30.640255
+              ],
+              [
+                103.963716,
+                30.640678
+              ],
+              [
+                103.963646,
+                30.640909
+              ],
+              [
+                103.962834,
+                30.643601
+              ],
+              [
+                103.962704,
+                30.643998
+              ],
+              [
+                103.962609,
+                30.64428
+              ],
+              [
+                103.962484,
+                30.644714
+              ],
+              [
+                103.961842,
+                30.64694
+              ],
+              [
+                103.961482,
+                30.647992
+              ],
+              [
+                103.961235,
+                30.648764
+              ],
+              [
+                103.961229,
+                30.648798
+              ],
+              [
+                103.961186,
+                30.649042
+              ],
+              [
+                103.961165,
+                30.649205
+              ],
+              [
+                103.961125,
+                30.649589
+              ],
+              [
+                103.961094,
+                30.650054
+              ],
+              [
+                103.961113,
+                30.650413
+              ],
+              [
+                103.961118,
+                30.650836
+              ],
+              [
+                103.961155,
+                30.651216
+              ],
+              [
+                103.961164,
+                30.651621
+              ],
+              [
+                103.961157,
+                30.652179
+              ],
+              [
+                103.961135,
+                30.654227
+              ],
+              [
+                103.961095,
+                30.656413
+              ],
+              [
+                103.961074,
+                30.65757
+              ],
+              [
+                103.961061,
+                30.658907
+              ],
+              [
+                103.96105,
+                30.660078
+              ],
+              [
+                103.961021,
+                30.661774
+              ],
+              [
+                103.96102,
+                30.66251
+              ],
+              [
+                103.961017,
+                30.664173
+              ],
+              [
+                103.960977,
+                30.665679
+              ],
+              [
+                103.96097,
+                30.665821
+              ],
+              [
+                103.960965,
+                30.666158
+              ],
+              [
+                103.960954,
+                30.668377
+              ],
+              [
+                103.966231,
+                30.668414
+              ],
+              [
+                103.967571,
+                30.668424
+              ],
+              [
+                103.96747,
+                30.669718
+              ],
+              [
+                103.96744,
+                30.670259
+              ]
+            ],
+            "type": "LineString"
+          },
+          "geometryKind": "road_network",
+          "snapOffsetM": 74.8
+        },
+        "metro": {
+          "min": 45,
+          "max": 65,
+          "lineLabel": "9号线2站至培风",
+          "stops": 2,
+          "steps": [
+            {
+              "type": "walk",
+              "label": "公寓步行至武青南路站D2口",
+              "min": 19,
+              "max": 23,
+              "geometry": {
+                "coordinates": [
+                  [
+                    103.974779,
+                    30.621202
+                  ],
+                  [
+                    103.975259,
+                    30.620402
+                  ],
+                  [
+                    103.975334,
+                    30.620125
+                  ],
+                  [
+                    103.978165,
+                    30.621346
+                  ],
+                  [
+                    103.978669,
+                    30.62159
+                  ],
+                  [
+                    103.978763,
+                    30.621636
+                  ],
+                  [
+                    103.978963,
+                    30.621733
+                  ],
+                  [
+                    103.980571,
+                    30.622462
+                  ],
+                  [
+                    103.980692,
+                    30.622516
+                  ],
+                  [
+                    103.980769,
+                    30.622551
+                  ],
+                  [
+                    103.980811,
+                    30.622571
+                  ],
+                  [
+                    103.98089,
+                    30.622606
+                  ],
+                  [
+                    103.982139,
+                    30.623172
+                  ],
+                  [
+                    103.982688,
+                    30.623431
+                  ],
+                  [
+                    103.982868,
+                    30.623469
+                  ],
+                  [
+                    103.982906,
+                    30.624905
+                  ],
+                  [
+                    103.982753,
+                    30.625519
+                  ],
+                  [
+                    103.982625,
+                    30.62582
+                  ],
+                  [
+                    103.982525,
+                    30.62616
+                  ]
+                ],
+                "type": "LineString"
+              },
+              "detail": "约1.25 km；核实出入口位置后保守估算"
+            },
+            {
+              "type": "wait",
+              "label": "进出站与首趟候车",
+              "min": 7,
+              "max": 12,
+              "detail": "规划余量，非实时等车时间"
+            },
+            {
+              "type": "train",
+              "label": "9号线 · 武青南路至培风2站",
+              "min": 4,
+              "max": 5,
+              "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                  [
+                    103.9828295,
+                    30.6257678
+                  ],
+                  [
+                    103.9759039,
+                    30.6486804
+                  ],
+                  [
+                    103.9749416,
+                    30.6639016
+                  ]
+                ]
+              },
+              "detail": "站间示意，车内时间参考"
+            },
+            {
+              "type": "walk",
+              "label": "培风站E口步行至学校东门",
+              "min": 17,
+              "max": 21,
+              "geometry": {
+                "coordinates": [
+                  [
+                    103.973755,
+                    30.664655
+                  ],
+                  [
+                    103.971341,
+                    30.66463
+                  ],
+                  [
+                    103.971332,
+                    30.664734
+                  ],
+                  [
+                    103.971317,
+                    30.664997
+                  ],
+                  [
+                    103.971229,
+                    30.666546
+                  ],
+                  [
+                    103.971119,
+                    30.668449
+                  ],
+                  [
+                    103.97105,
+                    30.66938
+                  ],
+                  [
+                    103.970994,
+                    30.669497
+                  ],
+                  [
+                    103.970911,
+                    30.669597
+                  ],
+                  [
+                    103.970781,
+                    30.669687
+                  ],
+                  [
+                    103.970632,
+                    30.669735
+                  ],
+                  [
+                    103.968844,
+                    30.669731
+                  ],
+                  [
+                    103.96754,
+                    30.669729
+                  ],
+                  [
+                    103.96747,
+                    30.669718
+                  ],
+                  [
+                    103.96744,
+                    30.670259
+                  ]
+                ],
+                "type": "LineString"
+              },
+              "detail": "约1.18 km；校门开放情况需确认"
+            }
+          ],
+          "notRecommended": false,
+          "km": 2.433
+        }
+      }
+    },
+    {
+      "id": "guanyu_jinnan_tianjie",
+      "name": "龙湖冠寓成都金楠天街店",
+      "shortName": "冠寓·金楠天街",
+      "mapName": "金楠天街冠寓",
+      "brand": "龙湖冠寓",
+      "address": "成都市武侯区武晋路1488号",
+      "areaName": "阳公桥 / 金楠天街",
+      "summary": "房型页面列有室内厨房、独立卫浴和洗衣机；需换乘时预留站内时间。",
+      "gcj": {
+        "lng": 103.9932409726536,
+        "lat": 30.647880691250325
+      },
+      "wgs": {
+        "lng": 103.99095976993056,
+        "lat": 30.650489848683968
+      },
+      "priceFrom": 1688,
+      "priceLabel": "官方或合作房型展示月租",
+      "areaLabel": "37㎡（已核实房型）",
+      "priceSourceUrl": "https://www.ziroomapartment.com/houseType/getDetail/2c9246a5922d59a1019294b04d640c76.html",
+      "rooms": [
+        {
+          "title": "雅致温馨单间D",
+          "area": "37㎡",
+          "rentMin": 1688,
+          "rentMax": 1745,
+          "status": "合作租赁页展示可签约，实际房号和入住日期需确认",
+          "source": "https://www.ziroomapartment.com/houseType/getDetail/2c9246a5922d59a1019294b04d640c76.html",
+          "bookingUrl": "https://www.ziroomapartment.com/houseType/getDetail/2c9246a5922d59a1019294b04d640c76.html",
+          "bookingLabel": "打开房型 · 预约租住",
+          "bookingNote": "进入对应租赁页面预约看房或联系管家。以具体入住日期、房号和最终合同报价为准。",
+          "photos": [
+            {
+              "url": "https://image.ziroom.com/g2m3/M00/CC/55/ChAZVGcPiiKAfWL0AAQXi_247BM801.jpg",
+              "localUrl": "images/guanyu_jinnan_tianjie_0_0_preview.jpg",
+              "caption": "起居室",
+              "sourceUrl": "https://www.ziroomapartment.com/houseType/getDetail/2c9246a5922d59a1019294b04d640c76.html"
+            }
+          ],
+          "priceIsFrom": false,
+          "photoNote": "图片与该房型及报价来自同一来源；属于房型参考图，不保证为当前空置房号实拍。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "房型/价格/真实室内图/预约",
+          "url": "https://www.ziroomapartment.com/houseType/getDetail/2c9246a5922d59a1019294b04d640c76.html"
+        },
+        {
+          "label": "2017年开业记录",
+          "url": "https://cq.cri.cn/n/20211018/bbe0eeba-f389-f661-b3d1-b697c750e372.html"
+        }
+      ],
+      "amenities": [
+        {
+          "label": "配套",
+          "value": "独立卫生间、抽油烟机、房内洗衣机、冰箱、中央空调"
+        },
+        {
+          "label": "房内",
+          "value": "设备以对应房型和签约房号确认为准。"
+        }
+      ],
+      "phone": null,
+      "category": "commercial",
+      "scope": "core",
+      "openedYear": 2017,
+      "openedLabel": "2017年开业，翻新年份待核实",
+      "openedSource": "https://cq.cri.cn/n/20211018/bbe0eeba-f389-f661-b3d1-b697c750e372.html",
+      "classificationNote": "按公开市场化月租房源筛选，未发现该店明确保租资格要求；是否有个别纳保房号需向门店确认。",
+      "feesNote": "展示基础月租；服务费、水电、押金、短租加价和当日空房以运营方最终报价为准。",
+      "pointNote": "官网 / 合作房源地图点已转换坐标系，具体楼门未经实测。",
+      "straightKm": 3.156236632137969,
+      "metrics": {
+        "walk": {
+          "min": 59,
+          "max": 73,
+          "km": 4.363,
+          "geometry": {
+            "coordinates": [
+              [
+                103.990633,
+                30.650246
+              ],
+              [
+                103.990271,
+                30.650606
+              ],
+              [
+                103.990015,
+                30.650901
+              ],
+              [
+                103.989669,
+                30.651294
+              ],
+              [
+                103.986488,
+                30.654674
+              ],
+              [
+                103.986359,
+                30.654835
+              ],
+              [
+                103.986261,
+                30.655055
+              ],
+              [
+                103.986271,
+                30.655244
+              ],
+              [
+                103.986281,
+                30.655433
+              ],
+              [
+                103.986347,
+                30.655727
+              ],
+              [
+                103.986624,
+                30.656349
+              ],
+              [
+                103.987118,
+                30.65732
+              ],
+              [
+                103.987035,
+                30.657358
+              ],
+              [
+                103.986514,
+                30.657655
+              ],
+              [
+                103.986453,
+                30.657775
+              ],
+              [
+                103.986426,
+                30.657824
+              ],
+              [
+                103.98632,
+                30.65792
+              ],
+              [
+                103.985683,
+                30.658274
+              ],
+              [
+                103.985537,
+                30.658344
+              ],
+              [
+                103.985207,
+                30.65833
+              ],
+              [
+                103.985045,
+                30.65837
+              ],
+              [
+                103.984264,
+                30.65887
+              ],
+              [
+                103.984489,
+                30.659146
+              ],
+              [
+                103.984536,
+                30.659293
+              ],
+              [
+                103.984579,
+                30.659426
+              ],
+              [
+                103.984665,
+                30.659696
+              ],
+              [
+                103.984652,
+                30.65985
+              ],
+              [
+                103.984418,
+                30.660135
+              ],
+              [
+                103.984359,
+                30.660309
+              ],
+              [
+                103.984056,
+                30.660542
+              ],
+              [
+                103.983971,
+                30.660673
+              ],
+              [
+                103.984001,
+                30.66078
+              ],
+              [
+                103.984154,
+                30.660968
+              ],
+              [
+                103.984295,
+                30.661206
+              ],
+              [
+                103.984331,
+                30.661355
+              ],
+              [
+                103.984333,
+                30.661464
+              ],
+              [
+                103.984301,
+                30.66159
+              ],
+              [
+                103.984198,
+                30.661789
+              ],
+              [
+                103.984131,
+                30.661775
+              ],
+              [
+                103.984063,
+                30.661783
+              ],
+              [
+                103.984001,
+                30.661809
+              ],
+              [
+                103.983954,
+                30.661852
+              ],
+              [
+                103.983926,
+                30.661906
+              ],
+              [
+                103.983921,
+                30.661961
+              ],
+              [
+                103.983936,
+                30.662015
+              ],
+              [
+                103.98397,
+                30.662061
+              ],
+              [
+                103.984019,
+                30.662096
+              ],
+              [
+                103.984037,
+                30.662102
+              ],
+              [
+                103.983602,
+                30.662909
+              ],
+              [
+                103.983648,
+                30.662927
+              ],
+              [
+                103.983695,
+                30.663002
+              ],
+              [
+                103.983744,
+                30.663275
+              ],
+              [
+                103.983585,
+                30.663484
+              ],
+              [
+                103.983408,
+                30.663668
+              ],
+              [
+                103.983307,
+                30.663773
+              ],
+              [
+                103.983406,
+                30.664015
+              ],
+              [
+                103.983507,
+                30.664067
+              ],
+              [
+                103.983549,
+                30.664075
+              ],
+              [
+                103.983623,
+                30.664089
+              ],
+              [
+                103.983695,
+                30.664084
+              ],
+              [
+                103.983679,
+                30.664136
+              ],
+              [
+                103.98367,
+                30.664183
+              ],
+              [
+                103.98433,
+                30.664173
+              ],
+              [
+                103.984548,
+                30.664166
+              ],
+              [
+                103.984542,
+                30.664229
+              ],
+              [
+                103.984538,
+                30.664273
+              ],
+              [
+                103.983723,
+                30.664326
+              ],
+              [
+                103.982736,
+                30.664591
+              ],
+              [
+                103.982707,
+                30.664602
+              ],
+              [
+                103.98277,
+                30.664812
+              ],
+              [
+                103.982727,
+                30.664821
+              ],
+              [
+                103.982566,
+                30.664359
+              ],
+              [
+                103.982619,
+                30.664212
+              ],
+              [
+                103.982552,
+                30.664198
+              ],
+              [
+                103.982329,
+                30.66419
+              ],
+              [
+                103.982314,
+                30.66419
+              ],
+              [
+                103.981708,
+                30.664187
+              ],
+              [
+                103.981325,
+                30.664192
+              ],
+              [
+                103.980637,
+                30.664236
+              ],
+              [
+                103.979965,
+                30.664305
+              ],
+              [
+                103.977921,
+                30.664471
+              ],
+              [
+                103.977865,
+                30.6645
+              ],
+              [
+                103.977625,
+                30.664507
+              ],
+              [
+                103.974913,
+                30.664777
+              ],
+              [
+                103.974714,
+                30.666568
+              ],
+              [
+                103.974712,
+                30.666585
+              ],
+              [
+                103.974431,
+                30.668473
+              ],
+              [
+                103.974272,
+                30.668472
+              ],
+              [
+                103.972461,
+                30.668459
+              ],
+              [
+                103.971119,
+                30.668449
+              ],
+              [
+                103.97105,
+                30.66938
+              ],
+              [
+                103.970994,
+                30.669497
+              ],
+              [
+                103.970911,
+                30.669597
+              ],
+              [
+                103.970781,
+                30.669687
+              ],
+              [
+                103.970632,
+                30.669735
+              ],
+              [
+                103.968844,
+                30.669731
+              ],
+              [
+                103.96754,
+                30.669729
+              ],
+              [
+                103.96747,
+                30.669718
+              ],
+              [
+                103.96744,
+                30.670259
+              ]
+            ],
+            "type": "LineString"
+          },
+          "geometryKind": "road_network",
+          "snapOffsetM": 55.8
+        },
+        "bike": {
+          "min": 21,
+          "max": 28,
+          "km": 4.621,
+          "geometry": {
+            "coordinates": [
+              [
+                103.990633,
+                30.650246
+              ],
+              [
+                103.990271,
+                30.650606
+              ],
+              [
+                103.990015,
+                30.650901
+              ],
+              [
+                103.989669,
+                30.651294
+              ],
+              [
+                103.986488,
+                30.654674
+              ],
+              [
+                103.986359,
+                30.654835
+              ],
+              [
+                103.986261,
+                30.655055
+              ],
+              [
+                103.986271,
+                30.655244
+              ],
+              [
+                103.986281,
+                30.655433
+              ],
+              [
+                103.986347,
+                30.655727
+              ],
+              [
+                103.986624,
+                30.656349
+              ],
+              [
+                103.987118,
+                30.65732
+              ],
+              [
+                103.987788,
+                30.658638
+              ],
+              [
+                103.988072,
+                30.659209
+              ],
+              [
+                103.98816,
+                30.659378
+              ],
+              [
+                103.989154,
+                30.661317
+              ],
+              [
+                103.989558,
+                30.66209
+              ],
+              [
+                103.989941,
+                30.662865
+              ],
+              [
+                103.99046,
+                30.663872
+              ],
+              [
+                103.990509,
+                30.663988
+              ],
+              [
+                103.990398,
+                30.663997
+              ],
+              [
+                103.989045,
+                30.664031
+              ],
+              [
+                103.98768,
+                30.664079
+              ],
+              [
+                103.987217,
+                30.664095
+              ],
+              [
+                103.98607,
+                30.664125
+              ],
+              [
+                103.984548,
+                30.664166
+              ],
+              [
+                103.984542,
+                30.664229
+              ],
+              [
+                103.984538,
+                30.664273
+              ],
+              [
+                103.983723,
+                30.664326
+              ],
+              [
+                103.982736,
+                30.664591
+              ],
+              [
+                103.982707,
+                30.664602
+              ],
+              [
+                103.98277,
+                30.664812
+              ],
+              [
+                103.982727,
+                30.664821
+              ],
+              [
+                103.982566,
+                30.664359
+              ],
+              [
+                103.982619,
+                30.664212
+              ],
+              [
+                103.982552,
+                30.664198
+              ],
+              [
+                103.982329,
+                30.66419
+              ],
+              [
+                103.982314,
+                30.66419
+              ],
+              [
+                103.981708,
+                30.664187
+              ],
+              [
+                103.981325,
+                30.664192
+              ],
+              [
+                103.980637,
+                30.664236
+              ],
+              [
+                103.979965,
+                30.664305
+              ],
+              [
+                103.977921,
+                30.664471
+              ],
+              [
+                103.977865,
+                30.6645
+              ],
+              [
+                103.977625,
+                30.664507
+              ],
+              [
+                103.974913,
+                30.664777
+              ],
+              [
+                103.974714,
+                30.666568
+              ],
+              [
+                103.974712,
+                30.666585
+              ],
+              [
+                103.974431,
+                30.668473
+              ],
+              [
+                103.974272,
+                30.668472
+              ],
+              [
+                103.972461,
+                30.668459
+              ],
+              [
+                103.971119,
+                30.668449
+              ],
+              [
+                103.97105,
+                30.66938
+              ],
+              [
+                103.970994,
+                30.669497
+              ],
+              [
+                103.970911,
+                30.669597
+              ],
+              [
+                103.970781,
+                30.669687
+              ],
+              [
+                103.970632,
+                30.669735
+              ],
+              [
+                103.968844,
+                30.669731
+              ],
+              [
+                103.96754,
+                30.669729
+              ],
+              [
+                103.96747,
+                30.669718
+              ],
+              [
+                103.96744,
+                30.670259
+              ]
+            ],
+            "type": "LineString"
+          },
+          "geometryKind": "road_network",
+          "snapOffsetM": 55.8
+        },
+        "metro": {
+          "min": 40,
+          "max": 60,
+          "lineLabel": "17号线转9号线 · 共2站",
+          "stops": 2,
+          "steps": [
+            {
+              "type": "walk",
+              "label": "公寓步行至阳公桥站B口",
+              "min": 8,
+              "max": 10,
+              "geometry": {
+                "coordinates": [
+                  [
+                    103.990633,
+                    30.650246
+                  ],
+                  [
+                    103.990271,
+                    30.650606
+                  ],
+                  [
+                    103.990015,
+                    30.650901
+                  ],
+                  [
+                    103.990197,
+                    30.650926
+                  ],
+                  [
+                    103.992118,
+                    30.651183
+                  ],
+                  [
+                    103.992488,
+                    30.651317
+                  ],
+                  [
+                    103.992626,
+                    30.651478
+                  ],
+                  [
+                    103.993806,
+                    30.651884
+                  ]
+                ],
+                "type": "LineString"
+              },
+              "detail": "约0.48 km；核实出入口位置后保守估算"
+            },
+            {
+              "type": "wait",
+              "label": "进出站与首趟候车",
+              "min": 7,
+              "max": 12,
+              "detail": "规划余量，非实时等车时间"
+            },
+            {
+              "type": "train",
+              "label": "17号线 · 阳公桥至机投桥1站",
+              "min": 2,
+              "max": 3,
+              "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                  [
+                    103.9931048,
+                    30.6517131
+                  ],
+                  [
+                    103.9759039,
+                    30.6486804
+                  ]
+                ]
+              },
+              "detail": "站间示意，车内时间参考"
+            },
+            {
+              "type": "wait",
+              "label": "机投桥换乘与再次候车",
+              "min": 5,
+              "max": 10,
+              "detail": "额外计入换乘步行与二次候车"
+            },
+            {
+              "type": "train",
+              "label": "9号线 · 机投桥至培风1站",
+              "min": 2,
+              "max": 3,
+              "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                  [
+                    103.9759039,
+                    30.6486804
+                  ],
+                  [
+                    103.9749416,
+                    30.6639016
+                  ]
+                ]
+              },
+              "detail": "站间示意，车内时间参考"
+            },
+            {
+              "type": "walk",
+              "label": "培风站E口步行至学校东门",
+              "min": 17,
+              "max": 21,
+              "geometry": {
+                "coordinates": [
+                  [
+                    103.973755,
+                    30.664655
+                  ],
+                  [
+                    103.971341,
+                    30.66463
+                  ],
+                  [
+                    103.971332,
+                    30.664734
+                  ],
+                  [
+                    103.971317,
+                    30.664997
+                  ],
+                  [
+                    103.971229,
+                    30.666546
+                  ],
+                  [
+                    103.971119,
+                    30.668449
+                  ],
+                  [
+                    103.97105,
+                    30.66938
+                  ],
+                  [
+                    103.970994,
+                    30.669497
+                  ],
+                  [
+                    103.970911,
+                    30.669597
+                  ],
+                  [
+                    103.970781,
+                    30.669687
+                  ],
+                  [
+                    103.970632,
+                    30.669735
+                  ],
+                  [
+                    103.968844,
+                    30.669731
+                  ],
+                  [
+                    103.96754,
+                    30.669729
+                  ],
+                  [
+                    103.96747,
+                    30.669718
+                  ],
+                  [
+                    103.96744,
+                    30.670259
+                  ]
+                ],
+                "type": "LineString"
+              },
+              "detail": "约1.18 km；校门开放情况需确认"
+            }
+          ],
+          "notRecommended": false,
+          "km": 1.664
+        }
+      }
+    }
+  ],
+  "stations": {
+    "zhongba": {
+      "name": "中坝站",
+      "gcj": {
+        "lng": 103.96411,
+        "lat": 30.673492
+      },
+      "wgs": {
+        "lng": 103.9619278,
+        "lat": 30.6761721
+      },
+      "lines": [
+        4
+      ],
+      "source": "https://www.amap.com/place/BV10536821"
+    },
+    "peifeng": {
+      "name": "培风站",
+      "gcj": {
+        "lng": 103.977166,
+        "lat": 30.661251
+      },
+      "wgs": {
+        "lng": 103.9749416,
+        "lat": 30.6639016
+      },
+      "lines": [
+        9,
+        13
+      ],
+      "source": "https://ditu.amap.com/place/BV10860018"
+    },
+    "wanjiawan": {
+      "name": "万家湾站",
+      "gcj": {
+        "lng": 103.962551,
+        "lat": 30.663145
+      },
+      "wgs": {
+        "lng": 103.960374,
+        "lat": 30.6658336
+      },
+      "lines": [
+        13
+      ],
+      "source": "https://www.amap.com/place/BV11424786"
+    },
+    "chengdu_west": {
+      "name": "成都西站",
+      "gcj": {
+        "lng": 103.976595,
+        "lat": 30.683429
+      },
+      "wgs": {
+        "lng": 103.9743716,
+        "lat": 30.6860712
+      },
+      "lines": [
+        4,
+        9
+      ],
+      "source": "https://ditu.amap.com/place/BV11315884"
+    },
+    "jitouqiao": {
+      "name": "机投桥站",
+      "gcj": {
+        "lng": 103.978131,
+        "lat": 30.646026
+      },
+      "wgs": {
+        "lng": 103.9759039,
+        "lat": 30.6486804
+      },
+      "lines": [
+        9,
+        17
+      ],
+      "source": "https://ditu.amap.com/place/BV10860017"
+    },
+    "wuqing_south": {
+      "name": "武青南路站",
+      "gcj": {
+        "lng": 103.98508,
+        "lat": 30.623124
+      },
+      "wgs": {
+        "lng": 103.9828295,
+        "lat": 30.6257678
+      },
+      "lines": [
+        3,
+        9
+      ],
+      "source": "https://www.amap.com/place/BV10781535"
+    },
+    "yanggongqiao": {
+      "name": "阳公桥站",
+      "gcj": {
+        "lng": 103.995394,
+        "lat": 30.649111
+      },
+      "wgs": {
+        "lng": 103.9931048,
+        "lat": 30.6517131
+      },
+      "lines": [
+        17
+      ],
+      "source": "https://ditu.amap.com/place/BV11425919"
+    }
+  },
+  "metroLines": [
+    {
+      "line": 4,
+      "stationIds": [
+        "chengdu_west",
+        "zhongba"
+      ]
+    },
+    {
+      "line": 9,
+      "stationIds": [
+        "chengdu_west",
+        "peifeng",
+        "jitouqiao",
+        "wuqing_south"
+      ]
+    },
+    {
+      "line": 13,
+      "stationIds": [
+        "wanjiawan",
+        "peifeng"
+      ]
+    },
+    {
+      "line": 17,
+      "stationIds": [
+        "yanggongqiao",
+        "jitouqiao"
+      ]
+    }
+  ],
+  "routingMethod": "步行和骑行折线来自一次性查询的Valhalla / FOSSGIS公开服务，依据OpenStreetMap路网计算，并缓存到本页面。不是高德实时导航，也不是现场实测；页面不会持续调用公开路由服务。时间区间包含路网计算值、端点到道路的连接余量及出入楼／停车等预留。",
+  "routingMetadata": {
+    "method": "Valhalla/FOSSGIS routing over OpenStreetMap road and path network; not live traffic or a field measurement",
+    "endpoint": "https://valhalla1.openstreetmap.de/route",
+    "attribution": "Routing: Valhalla / FOSSGIS e.V.; map data © OpenStreetMap contributors (ODbL)",
+    "walking_speed_kph": 4.5,
+    "cycling_speed_kph": 15,
+    "limitations": [
+      "OSM completeness and access tags may differ from on-site conditions, recent construction, campus gate access or current openings.",
+      "Apartment POIs can represent buildings rather than exact accessible entrances; routing snaps endpoints to the OSM network.",
+      "Metro station POIs represent stations, not necessarily the best surface exit. Indoor station movement, ticket gates and waiting are excluded from street-route estimates.",
+      "Travel times are routing model estimates. They exclude apartment elevators, bicycle unlocking/parking, real-time traffic signal delays and current congestion.",
+      "This is a one-off cached research dataset. The final map should not make ongoing public-demo API requests."
+    ]
+  },
+  "publicUrl": "https://hangzhangz.github.io/shude-apartments/",
+  "excludedPolicy": "已排除检索中明确属于保障性租赁住房的项目；当前清单为普通商业招租产品，并不表示已取得每一房号未纳保的行政证明。"
+}

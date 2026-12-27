@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#1749b5">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="成都树德中学光华校区商业长租公寓地图：排除保租房，比较房型图片、月租、开业信息及到校通勤，直达租赁预约页面。">
+  <title>树德光华 · 公寓通勤地图</title>
+  <link rel="stylesheet" href="vendor/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="brand"><span class="brand-icon" aria-hidden="true">⌂</span><div><h1>树德光华 <span>公寓通勤地图</span></h1><p>房型图片 · 月租与通勤 · 更新于 2026.12.27</p></div></div>
+    <div class="header-actions"><button id="share-map" class="button">分享地图</button><button id="compare-open" class="button">全量对比</button><button id="method-open" class="button subtle">数据与说明</button></div>
+  </header>
+  <section class="toolbar" aria-label="筛选公寓">
+    <div class="mode-group" aria-label="通勤方式">
+      <button data-mode="walk" class="mode-button active" aria-pressed="true">步行到校</button>
+      <button data-mode="bike" class="mode-button" aria-pressed="false">骑行到校</button>
+      <button data-mode="metro" class="mode-button" aria-pressed="false">步行＋地铁</button>
+    </div>
+    <label class="budget-label" for="budget">起租价上限 <strong id="budget-value">不限</strong><input id="budget" type="range" min="1000" max="3000" step="100" value="3000"></label>
+    <label class="filter-select">房龄<select id="catalog-filter"><option value="all">全部商业公寓</option><option value="new">2025年起开业</option><option value="dated">有新旧核实信息</option></select></label>
+    <label class="filter-select">范围<select id="scope-filter"><option value="core">近校 / 地铁2站内</option><option value="all">包含扩展备选</option></select></label>
+  </section>
+  <main class="workspace">
+    <aside class="sidebar" aria-label="公寓选择">
+      <div class="list-heading"><div><h2>可选公寓 <span id="result-count"></span></h2><p id="catalog-summary">点击查看实拍房型与预约入口</p></div><label class="sr-only" for="sort">排序方式</label><select id="sort"><option value="time">按通勤</option><option value="price">按起租价</option><option value="new">较新优先</option><option value="distance">按直线距离</option></select></div>
+      <div id="property-list" class="property-list"></div>
+      <p class="list-footnote">排除已确认的保租房、酒店与住宅散租。房型图片、租金与入口逐一对应；展示价不代表当前空房。通勤为到校东门的估算。</p>
+    </aside>
+    <section class="map-panel" aria-label="公寓与学校地理位置">
+      <div id="map" role="region" aria-label="可拖动缩放的成都树德光华公寓地图"></div>
+      <div class="map-top"><div class="destination-label"><span class="school-dot"></span><div><strong>树德中学 · 光华校区</strong><small>通勤终点：东门 · 光华南二路255号</small></div></div><button id="fit-all" class="button floating">显示全部</button></div>
+      <div class="map-bottom"><div class="map-options"><label><input type="checkbox" id="metro-layer" checked>地铁站线</label><label><input type="checkbox" id="radius-layer">1公里圈</label><label><input type="checkbox" id="basemap-layer" checked>街道底图</label></div><div class="map-key"><span class="key-line walking"></span>步行/骑行路网参考<span class="key-line transit"></span>地铁示意</div></div>
+      <div id="tile-status" class="tile-status" hidden>街道底图暂未加载；公寓标记、筛选和数据仍可使用。</div>
+    </section>
+    <aside id="detail" class="detail" aria-label="所选公寓详情" aria-live="polite"></aside>
+  </main>
+  <dialog id="compare-dialog" class="compare-dialog"><div class="dialog-head"><div><h2 id="compare-title">公寓一起比较</h2><p>通勤终点统一为光华校区东门；时间均为规划估算。</p></div><button class="button dialog-close" aria-label="关闭对比">关闭</button></div><div id="compare-table" class="table-wrap"></div><div class="dialog-foot"><span>月租为展示价，房源与费用以门店确认为准。</span><button id="export-csv" class="button">导出对比表</button></div></dialog>
+  <dialog id="method-dialog" class="method-dialog"><div class="dialog-head"><div><h2>数据与说明</h2><p>位置、价格与通勤，使用不同的证据口径。</p></div><button class="button dialog-close" aria-label="关闭说明">关闭</button></div><div id="method-content" class="method-content"></div></dialog>
+  <dialog id="photo-dialog" class="photo-dialog"><div class="dialog-head"><h2 id="photo-title">房型照片</h2><button class="button dialog-close" aria-label="关闭照片">关闭</button></div><img id="photo-full" alt=""><p id="photo-caption"></p></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <noscript><p class="noscript">请启用JavaScript查看交互式地图。收录9家公寓：冠寓光华大道、冠寓成都西站、冠寓青羊新城、冠寓武侯欢肆、武青南路柚米寓、成都西站自如寓Lite、草莓社区青羊、冠寓武侯新城和冠寓金楠天街。所有通勤时间包含到学校东门的接驳。</p></noscript>
+  <script src="vendor/leaflet.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
