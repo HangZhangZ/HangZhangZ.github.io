@@ -2,7 +2,7 @@
   'use strict';
   const D = window.SHUDE_DATA;
   if (!D || !window.L) { document.getElementById('detail').textContent = '地图资源未加载，请刷新页面。'; return; }
-  const state = { mode: 'walk', budget: 3000, sort: 'time', catalog: 'all', scope: 'core', selected: 'guanghua_avenue', rooms: {}, photos: {} };
+  const state = { mode: 'walk', budget: 3000, sort: 'time', brand: 'all', catalog: 'all', scope: 'core', selected: 'guanghua_avenue', rooms: {}, photos: {} };
   const byId = Object.fromEntries(D.apartments.map(p => [p.id, p]));
   const $ = id => document.getElementById(id);
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -16,6 +16,8 @@
   const urlState = new URLSearchParams(location.search);
   if (byId[urlState.get('apartment')]) state.selected = urlState.get('apartment');
   if (['walk','bike','metro'].includes(urlState.get('mode'))) state.mode = urlState.get('mode');
+  if (urlState.get('brand') === 'guanyu') state.brand = 'guanyu';
+  $('brand-filter').value = state.brand;
   async function copyText(value) {
     try { await navigator.clipboard.writeText(value); toast('链接已复制'); }
     catch { window.prompt('复制此链接后，可在浏览器中打开：', value); }
@@ -83,6 +85,7 @@
   let currentVisible = D.apartments.slice();
   function visibleProperties() {
     const list = D.apartments.filter(p => (state.budget === 3000 || (p.priceFrom!==null && p.priceFrom <= state.budget)) &&
+      (state.brand === 'all' || p.brand === '龙湖冠寓') &&
       (state.scope === 'all' || p.scope !== 'extended') &&
       (state.catalog === 'all' || (state.catalog === 'new' ? p.openedYear >= 2025 : state.catalog==='dated' ? !!p.openedSource : (p.category || 'commercial') === state.catalog)));
     return list.sort((a, b) => state.sort === 'price' ? (a.priceFrom??Infinity)-(b.priceFrom??Infinity) : state.sort==='new' ? (b.openedYear||0)-(a.openedYear||0) : state.sort === 'distance' ? a.straightKm - b.straightKm : selectedMetric(a).min - selectedMetric(b).min);
@@ -102,11 +105,12 @@
   }
   function renderList() {
     $('result-count').textContent = currentVisible.length;
-    $('catalog-summary').textContent = `${D.apartments.length}家已核实 · 另有${D.research?.leads?.length || 0}条补充线索`;
+    $('catalog-summary').textContent = state.brand === 'guanyu' ? `只看龙湖冠寓 · 当前符合条件${currentVisible.length}家` : `${D.apartments.length}家已核实 · 另有${D.research?.leads?.length || 0}条补充线索`;
+    $('research-summary').hidden = state.brand !== 'all';
     $('property-list').innerHTML = currentVisible.length ? currentVisible.map(card).join('') : `<div class="empty-state">${state.catalog==='new' ? '暂未核实到符合范围、2025年起开业且不属于已知保租房项目的商业公寓。开业年份未知的项目仍保留在全部选择中。' : '当前条件下暂无已核实公寓。'}<br><button class="button" id="reset-budget">恢复全部公寓</button></div>`;
     $('property-list').querySelectorAll('[data-property]').forEach(el => el.addEventListener('click', () => selectProperty(el.dataset.property, true)));
     const reset = $('reset-budget');
-    if (reset) reset.addEventListener('click', () => { state.budget = 3000; state.catalog='all';state.scope='all'; $('budget').value = 3000; $('catalog-filter').value='all';$('scope-filter').value='all'; update(); fitAll(); });
+    if (reset) reset.addEventListener('click', () => { state.budget = 3000; state.brand='all'; state.catalog='all';state.scope='all'; $('budget').value = 3000; $('brand-filter').value='all'; $('catalog-filter').value='all';$('scope-filter').value='all'; update(); syncBrandUrl(); fitAll(); });
   }
   const labelLines = L.layerGroup().addTo(map);
   let apartmentMarkers = [];
@@ -278,10 +282,19 @@
     $('budget-value').textContent = state.budget === 3000 ? '不限' : '¥' + number(state.budget);
     renderList(); renderMarkers(); renderDetail(); drawRoute(byId[state.selected]);
   }
+  function syncBrandUrl() {
+    const url = new URL(location.href);
+    if (state.brand === 'guanyu') url.searchParams.set('brand', 'guanyu');
+    else url.searchParams.delete('brand');
+    if (state.selected) url.searchParams.set('apartment', state.selected);
+    else url.searchParams.delete('apartment');
+    url.searchParams.set('mode', state.mode);
+    history.replaceState(null, '', url);
+  }
   function renderCompare() {
     $('compare-title').textContent = `${D.apartments.length}家公寓，一起比较`;
     $('compare-table').innerHTML = `<table><thead><tr><th>公寓</th><th>展示月租</th><th>步行估算</th><th>骑行估算</th><th>地铁通勤估算</th><th>房型范围</th></tr></thead><tbody>${D.apartments.map(p => `<tr><td><button type="button" data-compare-id="${p.id}">${esc(p.shortName)}</button><small>${esc(p.areaName)}</small></td><td class="number">${money(p.priceFrom)}起<small>基础月租</small></td><td class="number">${ranges(p.metrics.walk)} 分<small>${p.metrics.walk.km.toFixed(2)} km路网</small></td><td class="number">${ranges(p.metrics.bike)} 分<small>${p.metrics.bike.km.toFixed(2)} km路网</small></td><td class="number">${p.metrics.metro.notRecommended ? '直接步行优先' : ranges(p.metrics.metro) + ' 分'}<small>${esc(p.metrics.metro.lineLabel)}</small></td><td class="number">${esc(p.areaLabel)}</td></tr>`).join('')}</tbody></table>`;
-    $('compare-table').querySelectorAll('[data-compare-id]').forEach(el => el.addEventListener('click', () => { $('compare-dialog').close(); state.budget = 3000; state.catalog='all'; state.scope='all'; $('budget').value = 3000; $('catalog-filter').value='all'; $('scope-filter').value='all'; update(); selectProperty(el.dataset.compareId, true); }));
+    $('compare-table').querySelectorAll('[data-compare-id]').forEach(el => el.addEventListener('click', () => { $('compare-dialog').close(); state.budget = 3000; state.brand='all'; state.catalog='all'; state.scope='all'; $('budget').value = 3000; $('brand-filter').value='all'; $('catalog-filter').value='all'; $('scope-filter').value='all'; update(); syncBrandUrl(); selectProperty(el.dataset.compareId, true); }));
   }
   function renderMethod() {
     $('method-content').innerHTML = `
@@ -332,7 +345,8 @@
   $('sort').addEventListener('change', event => { state.sort = event.target.value; update(); });
   $('catalog-filter').addEventListener('change',event=>{state.catalog=event.target.value;update();fitAll();});
   $('scope-filter').addEventListener('change',event=>{state.scope=event.target.value;update();fitAll();});
-  $('share-map').addEventListener('click',()=>{const url=new URL(D.publicUrl||location.href);if(state.selected)url.searchParams.set('apartment',state.selected);url.searchParams.set('mode',state.mode);copyText(url.href);});
+  $('brand-filter').addEventListener('change',event=>{state.brand=event.target.value;update();syncBrandUrl();fitAll();});
+  $('share-map').addEventListener('click',()=>{const url=new URL(D.publicUrl||location.href);if(state.selected)url.searchParams.set('apartment',state.selected);url.searchParams.set('mode',state.mode);if(state.brand==='guanyu')url.searchParams.set('brand','guanyu');else url.searchParams.delete('brand');copyText(url.href);});
   $('fit-all').addEventListener('click', fitAll);
   $('metro-layer').addEventListener('change', e => e.target.checked ? stationLayer.addTo(map) : map.removeLayer(stationLayer));
   $('radius-layer').addEventListener('change', e => e.target.checked ? circleLayer.addTo(map) : map.removeLayer(circleLayer));
